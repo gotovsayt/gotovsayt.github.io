@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ТОРК — автосервис (пример сайта)</title>
+  <meta name="description" content="Пример сайта автосервиса. Название и данные выдуманы.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#14161A">
+  <link rel="preload" href="../../assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23F26B1D'/%3E%3Cpath d='M9 10h14M16 10v13' stroke='%23fff' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+  <!-- Плашка примера -->
+  <div class="demo-bar">
+    <span>Это пример сайта для автосервиса · данные выдуманы</span>
+    <a href="../../index.html#examples">← На витрину</a>
+  </div>
+
+  <header class="hdr">
+    <div class="wrap hdr__in">
+      <a href="#top" class="brand" aria-label="ТОРК — на главную">
+        <span class="brand__mark">Т</span>
+        <span class="brand__name">ТОРК<small>автосервис</small></span>
+      </a>
+      <nav class="menu" id="menu">
+        <a href="#services">Услуги и цены</a>
+        <a href="#why">Почему мы</a>
+        <a href="#works">Работы</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="hdr__right">
+        <span class="hdr__hours"><i class="dot"></i>Сегодня до 21:00</span>
+        <button class="b b--line b--sm js-demo" data-msg="call">Позвонить</button>
+        <a href="#booking" class="b b--accent b--sm">Записаться</a>
+      </div>
+      <button class="burger" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Первый экран -->
+    <section class="hero">
+      <img class="hero__bg" src="img/hero.webp" alt="Цех автосервиса с подъёмником" fetchpriority="high">
+      <div class="hero__shade"></div>
+      <div class="wrap hero__in">
+        <p class="kicker up">Ремонт и обслуживание легковых авто</p>
+        <h1 class="up" style="--d:.08s">Чиним машину <span>без&nbsp;сюрпризов</span> в&nbsp;счёте</h1>
+        <p class="hero__lead up" style="--d:.16s">Называем цену до начала работ и не меняем её. Показываем старые запчасти. Даём гарантию 12 месяцев.</p>
+        <div class="hero__btns up" style="--d:.24s">
+          <a href="#booking" class="b b--accent">Записаться на ремонт</a>
+          <a href="#services" class="b b--glass">Смотреть цены</a>
+        </div>
+        <ul class="hero__stats up" style="--d:.32s">
+          <li><b data-num="12">12</b><span>лет работаем</span></li>
+          <li><b data-num="6">6</b><span>подъёмников</span></li>
+          <li><b data-num="9400" data-suffix="+">9 400+</b><span>машин отремонтировали</span></li>
+          <li><b>12 мес.</b><span>гарантия на работы</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Преимущества-полоса -->
+    <section class="strip">
+      <div class="wrap strip__in">
+        <div><b>Диагностика</b><span>в день обращения</span></div>
+        <div><b>Цена фиксируется</b><span>до начала работ</span></div>
+        <div><b>Старые запчасти</b><span>отдаём вам</span></div>
+        <div><b>Комната ожидания</b><span>кофе и Wi-Fi</span></div>
+      </div>
+    </section>
+
+    <!-- Услуги -->
+    <section class="sec" id="services">
+      <div class="wrap">
+        <div class="sec__head">
+          <p class="kicker up">Услуги и цены</p>
+          <h2 class="up" style="--d:.06s">Цены — на&nbsp;сайте, а&nbsp;не&nbsp;«по&nbsp;телефону»</h2>
+        </div>
+
+        <div class="svc">
+          <article class="svc__card up">
+            <div class="svc__img"><img src="img/diag.webp" alt="Мастер проверяет двигатель" loading="lazy"></div>
+            <div class="svc__body">
+              <h3>Компьютерная диагностика</h3>
+              <p>Считываем ошибки, проверяем датчики и ходовую. Говорим, что срочно, а что может подождать.</p>
+              <p class="svc__price">от 1 200 ₽</p>
+            </div>
+          </article>
+          <article class="svc__card up" style="--d:.06s">
+            <div class="svc__img"><img src="img/engine.webp" alt="Мастер работает под капотом" loading="lazy"></div>
+            <div class="svc__body">
+              <h3>Техобслуживание (ТО)</h3>
+              <p>Масло, фильтры, свечи, проверка жидкостей — по регламенту вашей машины.</p>
+              <p class="svc__price">от 2 500 ₽</p>
+            </div>
+          </article>
+          <article class="svc__card up" style="--d:.12s">
+            <div class="svc__img"><img src="img/lift.webp" alt="Машина на подъёмнике" loading="lazy"></div>
+            <div class="svc__body">
+              <h3>Ремонт подвески</h3>
+              <p>Стойки, рычаги, сайлентблоки, шаровые. Убираем стуки и скрипы.</p>
+              <p class="svc__price">от 1 800 ₽</p>
+            </div>
+          </article>
+          <article class="svc__card up" style="--d:.18s">
+            <div class="svc__img"><img src="img/tires.webp" alt="Мастер меняет колесо" loading="lazy"></div>
+            <div class="svc__body">
+              <h3>Шиномонтаж</h3>
+              <p>Сезонная замена колёс с балансировкой. Можно оставить шины на хранение.</p>
+              <p class="svc__price">от 1 600 ₽</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="price up">
+          <div class="price__tabs" role="tablist">
+            <button class="price__tab is-on" data-p="0">Обслуживание</button>
+            <button class="price__tab" data-p="1">Ремонт</button>
+            <button class="price__tab" data-p="2">Шины и колёса</button>
+          </div>
+          <div class="price__list is-on" data-pl="0">
+            <div class="row"><span>Замена масла в двигателе</span><i></i><b>от 800 ₽</b></div>
+            <div class="row"><span>Замена воздушного и салонного фильтров</span><i></i><b>от 500 ₽</b></div>
+            <div class="row"><span>Замена свечей зажигания</span><i></i><b>от 900 ₽</b></div>
+            <div class="row"><span>Замена тормозной жидкости</span><i></i><b>от 1 200 ₽</b></div>
+            <div class="row"><span>Заправка кондиционера</span><i></i><b>от 2 000 ₽</b></div>
+          </div>
+          <div class="price__list" data-pl="1" hidden>
+            <div class="row"><span>Замена тормозных колодок (ось)</span><i></i><b>от 1 500 ₽</b></div>
+            <div class="row"><span>Замена амортизатора</span><i></i><b>от 1 800 ₽</b></div>
+            <div class="row"><span>Замена ремня ГРМ</span><i></i><b>от 6 500 ₽</b></div>
+            <div class="row"><span>Замена сцепления</span><i></i><b>от 7 000 ₽</b></div>
+            <div class="row"><span>Ремонт системы охлаждения</span><i></i><b>от 2 500 ₽</b></div>
+          </div>
+          <div class="price__list" data-pl="2" hidden>
+            <div class="row"><span>Сезонная замена колёс (R13–R16)</span><i></i><b>от 1 600 ₽</b></div>
+            <div class="row"><span>Сезонная замена колёс (R17–R20)</span><i></i><b>от 2 400 ₽</b></div>
+            <div class="row"><span>Развал-схождение</span><i></i><b>2 200 ₽</b></div>
+            <div class="row"><span>Ремонт прокола</span><i></i><b>от 500 ₽</b></div>
+            <div class="row"><span>Хранение шин (сезон)</span><i></i><b>4 000 ₽</b></div>
+          </div>
+          <p class="price__note">Точную цену называем после осмотра — до начала работ. Запчасти можно привезти свои.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Почему мы -->
+    <section class="sec sec--dark" id="why">
+      <div class="wrap why">
+        <div class="why__img up">
+          <img src="img/wheel.webp" alt="Мастер ТОРК у автомобиля" loading="lazy">
+          <div class="why__badge"><b>12</b><span>месяцев гарантии на&nbsp;работы</span></div>
+        </div>
+        <div class="why__text">
+          <p class="kicker up">Почему нам доверяют</p>
+          <h2 class="up" style="--d:.06s">Делаем так, как сделали&nbsp;бы для&nbsp;себя</h2>
+          <ul class="why__list">
+            <li class="up" style="--d:.1s"><span class="why__ico">01</span><div><h3>Честная смета</h3><p>Согласуем каждую работу до начала. Если найдём что-то ещё — сначала позвоним вам.</p></div></li>
+            <li class="up" style="--d:.16s"><span class="why__ico">02</span><div><h3>Опытные мастера</h3><p>Средний стаж мастеров — 10 лет. Специализация на японских, корейских и европейских авто.</p></div></li>
+            <li class="up" style="--d:.22s"><span class="why__ico">03</span><div><h3>Своё оборудование</h3><p>Сканеры для диагностики, стенд развал-схождения, шиномонтаж до R20.</p></div></li>
+            <li class="up" style="--d:.28s"><span class="why__ico">04</span><div><h3>Фото и видео отчёт</h3><p>Присылаем фото проблемных деталей в ВК — видно, за что вы платите.</p></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Как проходит ремонт -->
+    <section class="sec">
+      <div class="wrap">
+        <div class="sec__head">
+          <p class="kicker up">Как проходит ремонт</p>
+          <h2 class="up" style="--d:.06s">Четыре шага — и&nbsp;машина снова в&nbsp;строю</h2>
+        </div>
+        <ol class="flow">
+          <li class="up"><b>1</b><h3>Запись</h3><p>Онлайн или по телефону — на удобное время.</p></li>
+          <li class="up" style="--d:.06s"><b>2</b><h3>Диагностика</h3><p>Находим причину и называем точную цену.</p></li>
+          <li class="up" style="--d:.12s"><b>3</b><h3>Ремонт</h3><p>Только то, что вы согласовали. Пишем, когда готово.</p></li>
+          <li class="up" style="--d:.18s"><b>4</b><h3>Выдача</h3><p>Показываем замену, отдаём старые детали, гарантия — в чеке.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Галерея -->
+    <section class="sec sec--gray" id="works">
+      <div class="wrap">
+        <div class="sec__head">
+          <p class="kicker up">Наш сервис</p>
+          <h2 class="up" style="--d:.06s">Чистый цех и&nbsp;порядок в&nbsp;работе</h2>
+        </div>
+        <div class="gal">
+          <figure class="gal__i gal__i--big up"><img src="img/hero.webp" alt="Цех с подъёмниками" loading="lazy"></figure>
+          <figure class="gal__i up" style="--d:.06s"><img src="img/storage.webp" alt="Хранение шин" loading="lazy"></figure>
+          <figure class="gal__i up" style="--d:.12s"><img src="img/pressure.webp" alt="Проверка давления в шинах" loading="lazy"></figure>
+          <figure class="gal__i up" style="--d:.18s"><img src="img/lift.webp" alt="Осмотр ходовой на подъёмнике" loading="lazy"></figure>
+          <figure class="gal__i up" style="--d:.24s"><img src="img/diag.webp" alt="Диагностика двигателя" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="sec" id="reviews">
+      <div class="wrap">
+        <div class="sec__head sec__head--row">
+          <div>
+            <p class="kicker up">Отзывы</p>
+            <h2 class="up" style="--d:.06s">Что говорят клиенты</h2>
+          </div>
+          <div class="rating up" style="--d:.12s"><b>4,9</b><span class="stars">★★★★★</span><small>по отзывам на картах</small></div>
+        </div>
+        <div class="revs">
+          <article class="rev up"><p>«Приехал со стуком в подвеске. Сразу сказали цену, сделали за день, старые стойки отдали. Цена совпала с той, что назвали утром».</p><footer><b>Алексей</b><span>Kia Rio</span></footer></article>
+          <article class="rev up" style="--d:.06s"><p>«Записалась через сайт на шиномонтаж, приняли минута в минуту. Пока ждала — кофе и Wi-Fi. Буду ездить сюда».</p><footer><b>Марина</b><span>Hyundai Creta</span></footer></article>
+          <article class="rev up" style="--d:.12s"><p>«Прислали фото колодок в ВК до замены — видно, что реально стёрты. Впервые не чувствовал, что меня разводят».</p><footer><b>Дмитрий</b><span>Toyota Camry</span></footer></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Запись -->
+    <section class="sec sec--dark" id="booking">
+      <div class="wrap book">
+        <div class="book__text">
+          <p class="kicker up">Онлайн-запись</p>
+          <h2 class="up" style="--d:.06s">Запишитесь — перезвоним за&nbsp;15&nbsp;минут</h2>
+          <p class="up" style="--d:.12s">Выберите услугу и удобный день. Мастер свяжется, уточнит детали и подтвердит время.</p>
+          <ul class="book__ticks up" style="--d:.18s">
+            <li>Без предоплаты</li>
+            <li>Диагностика при ремонте — бесплатно</li>
+            <li>Можно приехать со своими запчастями</li>
+          </ul>
+        </div>
+        <form class="form up" style="--d:.1s" novalidate>
+          <label><span>Ваше имя</span><input name="name" type="text" placeholder="Иван" autocomplete="off" required></label>
+          <label><span>Телефон</span><input name="phone" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="off" required></label>
+          <label><span>Марка и модель</span><input name="car" type="text" placeholder="Например, Kia Rio" autocomplete="off"></label>
+          <div class="form__2">
+            <label><span>Услуга</span>
+              <select name="service">
+                <option>Диагностика</option><option>ТО</option><option>Ремонт подвески</option><option>Шиномонтаж</option><option>Другое</option>
+              </select>
+            </label>
+            <label><span>Дата</span><input name="date" type="date"></label>
+          </div>
+          <button class="b b--accent b--block" type="submit">Записаться</button>
+          <p class="form__note">Нажимая кнопку, вы соглашаетесь на обработку данных</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="sec" id="contacts">
+      <div class="wrap contacts">
+        <div class="contacts__info">
+          <p class="kicker up">Контакты</p>
+          <h2 class="up" style="--d:.06s">Приезжайте</h2>
+          <dl class="up" style="--d:.12s">
+            <div><dt>Адрес</dt><dd>ул. Промышленная, 17 <small>(пример адреса)</small></dd></div>
+            <div><dt>Режим работы</dt><dd>Пн–Сб 9:00–21:00<br>Вс 10:00–18:00</dd></div>
+            <div><dt>Телефон</dt><dd><button class="linkbtn js-demo" data-msg="call">Показать номер</button></dd></div>
+          </dl>
+          <div class="contacts__btns up" style="--d:.18s">
+            <button class="b b--accent js-demo" data-msg="vk">Написать в ВК</button>
+            <button class="b b--line js-demo" data-msg="route">Построить маршрут</button>
+          </div>
+        </div>
+        <div class="map up" style="--d:.1s" aria-label="Схема проезда (пример)">
+          <svg viewBox="0 0 600 420" role="img" aria-hidden="true">
+            <rect width="600" height="420" fill="#E9EBEE"/>
+            <g stroke="#fff" stroke-width="26" fill="none" stroke-linecap="round">
+              <path d="M-20 300 L620 250"/><path d="M180 -20 L230 440"/><path d="M420 -20 L380 440"/>
+            </g>
+            <g stroke="#fff" stroke-width="12" fill="none" opacity=".9"><path d="M-20 110 L620 140"/><path d="M60 440 L120 -20"/><path d="M520 440 L560 -20"/></g>
+            <g fill="#D7DBE0"><rect x="250" y="160" width="110" height="70" rx="6"/><rect x="40" y="150" width="110" height="80" rx="6"/><rect x="440" y="290" width="120" height="90" rx="6"/><rect x="250" y="300" width="100" height="90" rx="6"/><rect x="440" y="30" width="110" height="80" rx="6"/></g>
+            <g class="pin"><circle cx="305" cy="195" r="34" fill="#F26B1D" opacity=".18"/><path d="M305 150c-17 0-30 13-30 30 0 22 30 50 30 50s30-28 30-50c0-17-13-30-30-30z" fill="#F26B1D"/><circle cx="305" cy="180" r="10" fill="#fff"/></g>
+          </svg>
+          <span class="map__label">Здесь будет ваша карта</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ftr">
+    <div class="wrap ftr__in">
+      <span class="brand brand--sm"><span class="brand__mark">Т</span><span class="brand__name">ТОРК</span></span>
+      <span>© ТОРК — пример сайта автосервиса. Название, адрес, цены и отзывы выдуманы.</span>
+      <a href="../../index.html#examples">Хочу такой сайт →</a>
+    </div>
+  </footer>
+
+  <!-- Окно «это пример» -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <span class="modal__ico">i</span>
+      <h3 id="modal-title">Это пример сайта</h3>
+      <p id="modal-text">На вашем сайте здесь будет ваш номер телефона.</p>
+      <div class="modal__btns">
+        <a href="../../index.html#contact" class="b b--accent">Хочу такой сайт</a>
+        <button class="b b--line js-close" type="button">Понятно</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

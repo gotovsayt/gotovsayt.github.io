@@ -1,0 +1,21 @@
+# Не отправлять на GitHub:
+
+# копии проекта (zip) и временное
+копии/
+*.zip
+*.tmp
+*.log
+
+# ключи и пароли
+.env
+*.config.json
+secret.json
+
+# программы и зависимости
+node_modules/
+node.exe
+
+# мусор Windows и редакторов
+Thumbs.db
+desktop.ini
+.vscode/
