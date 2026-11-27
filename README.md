@@ -6,6 +6,8 @@
 
 - **Витрина:** https://rbogacev12-bit.github.io/site-for-sites/
 - **Пример — сайт автосервиса «ТОРК»:** https://rbogacev12-bit.github.io/site-for-sites/demo/avtoservis/
+- **Пример — студия красоты «КОРА»:** https://rbogacev12-bit.github.io/site-for-sites/demo/salon/
+- **Пример — доставка суши и пиццы «ТЭНГУ»:** https://rbogacev12-bit.github.io/site-for-sites/demo/dostavka/
 
 > Название, адрес, цены и отзывы в примерах выдуманы.
 
