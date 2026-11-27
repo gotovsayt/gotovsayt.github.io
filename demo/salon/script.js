@@ -3,6 +3,16 @@
   var doc = document.documentElement;
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   doc.classList.add("js");
+  // Открыт внутри витрины (окно просмотра): ссылки «На витрину» / «Хочу такой сайт» закрывают окно
+  if (window.top !== window.self) {
+    document.documentElement.classList.add("embedded");
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest('a[href*="index.html"]');
+      if (!a) return;
+      e.preventDefault();
+      window.parent.postMessage({ type: "demo-go", hash: a.getAttribute("href").split("#")[1] || "examples" }, "*");
+    });
+  }
   if (/[?&]shot\b/.test(location.search)) { doc.classList.add("shot-mode"); reduce = true; }
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };

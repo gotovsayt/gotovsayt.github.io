@@ -2,6 +2,16 @@
   "use strict";
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   document.documentElement.classList.add("js");
+  // Открыт внутри витрины (окно просмотра): ссылки «На витрину» / «Хочу такой сайт» закрывают окно
+  if (window.top !== window.self) {
+    document.documentElement.classList.add("embedded");
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest('a[href*="index.html"]');
+      if (!a) return;
+      e.preventDefault();
+      window.parent.postMessage({ type: "demo-go", hash: a.getAttribute("href").split("#")[1] || "examples" }, "*");
+    });
+  }
   // Режим для скриншотов витрины (?shot): всё сразу видно, без анимаций
   if (/[?&]shot\b/.test(location.search)) {
     document.documentElement.classList.add("shot-mode");

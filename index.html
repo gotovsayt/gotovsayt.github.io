@@ -128,7 +128,7 @@
               <div class="laptop" data-parallax="-0.03">
                 <div class="laptop__screen">
                   <div class="laptop__bar"><i></i><i></i><i></i><span>torq-demo · автосервис</span></div>
-                  <a href="demo/avtoservis/" class="laptop__view shot" aria-label="Открыть пример сайта автосервиса">
+                  <a href="demo/avtoservis/index.html" class="laptop__view shot" aria-label="Открыть пример сайта автосервиса">
                     <img src="assets/img/demo-avtoservis-desktop.webp" alt="Пример сайта автосервиса на компьютере" loading="lazy">
                   </a>
                 </div>
@@ -152,7 +152,7 @@
                 <li>Заявка приходит владельцу в ВК</li>
                 <li>Пакет «Бизнес» — <span data-price="business">9 000 ₽</span></li>
               </ul>
-              <a href="demo/avtoservis/" class="btn btn--gold">Открыть пример <span aria-hidden="true">→</span></a>
+              <a href="demo/avtoservis/index.html" class="btn btn--gold">Открыть пример <span aria-hidden="true">→</span></a>
             </div>
           </article>
 
@@ -161,7 +161,7 @@
               <div class="laptop" data-parallax="-0.03">
                 <div class="laptop__screen">
                   <div class="laptop__bar"><i></i><i></i><i></i><span>kora-demo · студия красоты</span></div>
-                  <a href="demo/salon/" class="laptop__view shot" aria-label="Открыть пример сайта салона красоты">
+                  <a href="demo/salon/index.html" class="laptop__view shot" aria-label="Открыть пример сайта салона красоты">
                     <img src="assets/img/demo-salon-desktop.webp" alt="Пример сайта салона красоты на компьютере" loading="lazy">
                   </a>
                 </div>
@@ -185,7 +185,7 @@
                 <li>Заявка приходит владельцу в ВК</li>
                 <li>Пакет «Бизнес» — <span data-price="business">от 9 000 ₽</span></li>
               </ul>
-              <a href="demo/salon/" class="btn btn--gold">Открыть пример <span aria-hidden="true">→</span></a>
+              <a href="demo/salon/index.html" class="btn btn--gold">Открыть пример <span aria-hidden="true">→</span></a>
             </div>
           </article>
         </div>
@@ -197,7 +197,7 @@
               <div class="laptop" data-parallax="-0.03">
                 <div class="laptop__screen">
                   <div class="laptop__bar"><i></i><i></i><i></i><span>tengu-demo · суши и пицца</span></div>
-                  <a href="demo/dostavka/" class="laptop__view shot" aria-label="Открыть пример сайта доставки еды">
+                  <a href="demo/dostavka/index.html" class="laptop__view shot" aria-label="Открыть пример сайта доставки еды">
                     <img src="assets/img/demo-dostavka-desktop.webp" alt="Пример сайта доставки суши и пиццы на компьютере" loading="lazy">
                   </a>
                 </div>
@@ -221,7 +221,7 @@
                 <li>Заказ приходит владельцу в ВК</li>
                 <li>Пакет «Доставка» — <span data-price="delivery">от 15 000 ₽</span></li>
               </ul>
-              <a href="demo/dostavka/" class="btn btn--gold">Открыть пример <span aria-hidden="true">→</span></a>
+              <a href="demo/dostavka/index.html" class="btn btn--gold">Открыть пример <span aria-hidden="true">→</span></a>
             </div>
           </article>
         </div>
@@ -424,6 +424,23 @@
   </footer>
 
   <div class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Просмотр примера поверх витрины -->
+  <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-labelledby="viewer-title" hidden>
+    <div class="viewer__bar">
+      <span class="viewer__dot" aria-hidden="true"></span>
+      <span class="viewer__title" id="viewer-title">Пример сайта</span>
+      <a class="viewer__new" href="#" target="_blank" rel="noopener">Открыть в новой вкладке ↗</a>
+      <button class="viewer__close" type="button" aria-label="Закрыть пример">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        <span>Закрыть</span>
+      </button>
+    </div>
+    <div class="viewer__body">
+      <div class="viewer__loader" aria-hidden="true"><span></span></div>
+      <iframe class="viewer__frame" title="Пример сайта"></iframe>
+    </div>
+  </div>
 
   <script src="content.js"></script>
   <script src="assets/js/main.js" defer></script>

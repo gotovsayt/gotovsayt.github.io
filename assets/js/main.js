@@ -99,6 +99,60 @@
     ta.remove();
   }
 
+  /* ---------- Просмотр примера поверх витрины (закрывается крестиком, Esc или «Назад») ---------- */
+  var viewer = $("#viewer");
+  if (viewer) {
+    var vFrame = $(".viewer__frame", viewer), vTitle = $(".viewer__title", viewer), vNew = $(".viewer__new", viewer);
+    var vClose = $(".viewer__close", viewer), lastFocus = null, viaHistory = false;
+    vFrame.addEventListener("load", function () { if (vFrame.src) vFrame.classList.add("is-ready"); });
+
+    var openDemo = function (href, title) {
+      lastFocus = document.activeElement;
+      vTitle.textContent = title || "Пример сайта";
+      vNew.href = href;
+      vFrame.classList.remove("is-ready");
+      vFrame.src = href;
+      viewer.hidden = false;
+      document.body.classList.add("no-scroll");
+      requestAnimationFrame(function () { requestAnimationFrame(function () { viewer.classList.add("is-open"); }); });
+      vClose.focus();
+      // Кнопка «Назад» на телефоне закрывает пример, а не уводит с сайта
+      try { history.pushState({ demo: true }, ""); viaHistory = true; } catch (e) { viaHistory = false; }
+    };
+    var hideDemo = function () {
+      if (viewer.hidden) return;
+      viewer.classList.remove("is-open");
+      document.body.classList.remove("no-scroll");
+      setTimeout(function () { viewer.hidden = true; vFrame.removeAttribute("src"); vFrame.classList.remove("is-ready"); }, reduce ? 0 : 350);
+      if (lastFocus && lastFocus.focus) lastFocus.focus();
+    };
+    var closeDemo = function () {
+      if (viewer.hidden) return;
+      if (viaHistory && history.state && history.state.demo) { history.back(); } else { hideDemo(); }
+    };
+    window.addEventListener("popstate", function () { viaHistory = false; hideDemo(); });
+
+    $$('a[href^="demo/"]').forEach(function (a) {
+      a.addEventListener("click", function (e) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.button === 1) return; // ctrl+клик — как обычно, в новой вкладке
+        e.preventDefault();
+        var sc = a.closest(".showcase"), h = sc && $("h3", sc);
+        openDemo(a.getAttribute("href"), h ? h.textContent.replace(/\s+/g, " ").trim() : "");
+      });
+    });
+    vClose.addEventListener("click", closeDemo);
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !viewer.hidden) closeDemo(); });
+
+    // Сообщения от примера: «Хочу такой сайт» / «На витрину» — закрыть и показать нужный раздел
+    window.addEventListener("message", function (e) {
+      var d = e.data;
+      if (!d || d.type !== "demo-go" || viewer.hidden) return;
+      closeDemo();
+      var target = d.hash && document.getElementById(d.hash);
+      if (target) setTimeout(function () { target.scrollIntoView({ behavior: reduce ? "auto" : "smooth" }); }, 400);
+    });
+  }
+
   /* ---------- Меню на телефоне ---------- */
   var burger = $(".burger"), nav = $("#nav");
   if (burger && nav) {
