@@ -296,6 +296,7 @@ p { margin: 0; }
 .template { display: flex; align-items: center; gap: 16px; padding: 14px 14px 14px 22px; border-radius: 18px; background: rgba(14, 17, 23, .7); border: 1px dashed #3A4354; text-align: left; margin-top: 6px; max-width: 100%; }
 .template__text { font-size: 16px; }
 .template__gap { color: var(--gold-2); border-bottom: 1px dashed rgba(217, 178, 111, .5); }
+.cta__max { color: var(--muted); font-size: 15px; margin-top: -4px; }
 .cta__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 10px; }
 
 /* ===== Подвал ===== */

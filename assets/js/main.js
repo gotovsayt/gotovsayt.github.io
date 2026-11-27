@@ -60,8 +60,8 @@
       a.addEventListener("click", function (e) { e.preventDefault(); toast("Ссылку на ВК добавим, когда будут данные (content.js)"); });
     }
   });
-  var maxBtn = $(".js-max");
-  if (maxBtn && S.max) { maxBtn.hidden = false; maxBtn.href = S.max; maxBtn.target = "_blank"; maxBtn.rel = "noopener"; }
+  var maxNote = $(".cta__max");
+  if (maxNote && S.maxNote) maxNote.hidden = false;
 
   var phoneBtn = $(".js-phone");
   if (phoneBtn) {
