@@ -200,6 +200,9 @@ p { margin: 0; }
 @keyframes panelIn { from { opacity: 0; transform: translateY(14px); } }
 
 .showcase { display: grid; grid-template-columns: 1.35fr 1fr; gap: 56px; align-items: center; padding: clamp(24px, 3vw, 44px); border-radius: 28px; background: var(--surface); border: 1px solid var(--line); scroll-margin-top: 90px; }
+.showcase + .showcase { margin-top: 24px; }
+.showcase--flip { grid-template-columns: 1fr 1.35fr; }
+.showcase--flip .showcase__devices { order: 2; }
 .showcase__devices { position: relative; padding: 0 40px 40px 0; }
 .laptop__screen { border-radius: 14px 14px 0 0; padding: 0; background: #0A0C10; border: 1px solid #2B3240; border-bottom: 0; overflow: hidden; box-shadow: 0 40px 80px -40px rgba(0, 0, 0, .9); }
 .laptop__bar { display: flex; align-items: center; gap: 6px; height: 30px; padding: 0 12px; background: #151922; border-bottom: 1px solid #222836; }
@@ -323,6 +326,7 @@ p { margin: 0; }
   .trust__item:nth-child(2) { border-right: 0; }
   .trust__item:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
   .showcase { grid-template-columns: 1fr; gap: 36px; }
+  .showcase--flip .showcase__devices { order: 0; }
 }
 @media (max-width: 900px) {
   .hero__in { grid-template-columns: 1fr; gap: 50px; }

@@ -127,6 +127,18 @@
   });
   window.addEventListener("load", function () { moveInk($(".tab.is-active")); });
 
+  // Ссылка сразу на пример (сайт.ru/#salon, #dostavka) — открываем нужную вкладку и едем к нему
+  function openFromHash() {
+    var id = location.hash.slice(1), el = id && document.getElementById(id);
+    var panel = el && el.closest(".tab-panel");
+    if (!panel) return;
+    var tab = $('.tab[data-tab="' + panel.getAttribute("data-panel") + '"]');
+    if (tab && !tab.classList.contains("is-active")) tab.click();
+    setTimeout(function () { el.scrollIntoView({ behavior: reduce ? "auto" : "smooth" }); }, 60);
+  }
+  openFromHash();
+  window.addEventListener("hashchange", openFromHash);
+
   /* ---------- Вопросы: плавное открытие ---------- */
   $$(".faq details").forEach(function (d) {
     var sum = $("summary", d), body = $(".faq__a", d);
