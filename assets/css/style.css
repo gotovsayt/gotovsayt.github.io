@@ -94,7 +94,7 @@ p { margin: 0; }
 .header.is-scrolled { background: rgba(14, 17, 23, .72); backdrop-filter: blur(14px) saturate(140%); -webkit-backdrop-filter: blur(14px) saturate(140%); border-color: var(--line); }
 .header__in { display: flex; align-items: center; gap: 28px; height: 72px; transition: height .4s var(--ease); }
 .header.is-scrolled .header__in { height: 62px; }
-.logo { display: flex; align-items: center; gap: 12px; font-weight: 800; letter-spacing: -.01em; margin-right: auto; }
+.logo { display: flex; align-items: center; gap: 12px; min-height: 44px; font-weight: 800; letter-spacing: -.01em; margin-right: auto; }
 .logo__mark { width: 30px; height: 30px; border-radius: 9px; background: var(--gold); display: grid; align-content: center; gap: 3px; padding: 0 7px; }
 .logo__mark i { display: block; height: 2.6px; border-radius: 2px; background: var(--gold-ink); }
 .logo__mark i:nth-child(2) { width: 75%; } .logo__mark i:nth-child(3) { width: 50%; }
