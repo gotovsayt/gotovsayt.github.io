@@ -1,13 +1,13 @@
 # Сайты под ключ — витрина
 
-## 👉 [Открыть сайт](https://rbogacev12-bit.github.io/site-for-sites/)
+## 👉 [Открыть сайт](https://gotovsayt.github.io/)
 
 Сайт-витрина для продажи сайтов малому бизнесу: живые примеры, понятные цены, связь в ВК.
 
-- **Витрина:** https://rbogacev12-bit.github.io/site-for-sites/
-- **Пример — сайт автосервиса «ТОРК»:** https://rbogacev12-bit.github.io/site-for-sites/demo/avtoservis/
-- **Пример — студия красоты «КОРА»:** https://rbogacev12-bit.github.io/site-for-sites/demo/salon/
-- **Пример — доставка суши и пиццы «ТЭНГУ»:** https://rbogacev12-bit.github.io/site-for-sites/demo/dostavka/
+- **Витрина:** https://gotovsayt.github.io/
+- **Пример — сайт автосервиса «ТОРК»:** https://gotovsayt.github.io/demo/avtoservis/
+- **Пример — студия красоты «КОРА»:** https://gotovsayt.github.io/demo/salon/
+- **Пример — доставка суши и пиццы «ТЭНГУ»:** https://gotovsayt.github.io/demo/dostavka/
 
 > Название, адрес, цены и отзывы в примерах выдуманы.
 
