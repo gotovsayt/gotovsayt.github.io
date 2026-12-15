@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Лепесток — цветы с доставкой (пример сайта)</title>
+  <meta name="description" content="Пример сайта цветочной мастерской-одностраничника. Название и данные выдуманы.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#FBF3F0">
+  <link rel="preload" href="../../assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/cormorant-cyrillic-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23C8506B'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23fff'/%3E%3C/svg%3E">
+</head>
+<body id="top">
+  <div class="demo-bar">
+    <span>Это пример сайта цветочной мастерской (формат «Старт») · данные выдуманы</span>
+    <a href="../../index.html#examples">← На витрину</a>
+  </div>
+
+  <header class="hdr">
+    <div class="wrap hdr__in">
+      <a href="#top" class="logo" aria-label="Лепесток — в начало страницы">Лепесток<small>цветы с доставкой</small></a>
+      <nav class="menu" id="menu">
+        <a href="#bouquets">Букеты</a>
+        <a href="#how">Доставка</a>
+        <a href="#about">О нас</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a href="#" class="b b--rose b--sm hdr__cta js-demo" data-msg="vk">Заказать</a>
+      <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero__in">
+        <div class="hero__tx">
+          <p class="eyebrow up">Мастерская букетов с 2021 года</p>
+          <h1 class="up" style="--d:.08s">Цветы, которые <em>доезжают</em> свежими</h1>
+          <p class="hero__lead up" style="--d:.16s">Собираем букет после вашего заказа, а не с утра «на всякий случай». Перед отправкой присылаем фото: вы увидите букет раньше, чем тот, кому он предназначен.</p>
+          <div class="hero__btns up" style="--d:.24s">
+            <a href="#bouquets" class="b b--rose">Выбрать букет</a>
+            <a href="#" class="b b--line js-demo" data-msg="vk">Написать в ВК</a>
+          </div>
+          <ul class="facts up" style="--d:.32s">
+            <li><b>90 минут</b><span>срочная доставка</span></li>
+            <li><b>Фото</b><span>до отправки</span></li>
+            <li><b>3 дня</b><span>стоит или заменим</span></li>
+          </ul>
+        </div>
+        <div class="hero__ph up" style="--d:.12s">
+          <img src="img/hero.webp" alt="Свежие розы в вёдрах в мастерской" width="1800" height="1013">
+          <span class="hero__badge">Свежая поставка<br>по вторникам и пятницам</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="bouquets">
+      <div class="wrap">
+        <div class="head up">
+          <p class="eyebrow">Букеты</p>
+          <h2>Что собираем чаще всего</h2>
+          <p class="head__lead">Состав меняется по сезону. Если какого-то цветка нет, предложим замену того же оттенка и не дешевле. Не нашли своё — соберём под ваш бюджет, от&nbsp;2&nbsp;000&nbsp;₽.</p>
+        </div>
+        <div class="chips up" id="chips" role="group" aria-label="Фильтр букетов">
+          <button class="chip is-on" data-f="all" type="button" aria-pressed="true">Все</button>
+          <button class="chip" data-f="roses" type="button" aria-pressed="false">Розы</button>
+          <button class="chip" data-f="peony" type="button" aria-pressed="false">Пионы и тюльпаны</button>
+          <button class="chip" data-f="wild" type="button" aria-pressed="false">Полевые и сухоцветы</button>
+        </div>
+        <div class="grid" id="grid">
+          <article class="item" data-c="roses"><div class="item__ph"><span class="tag">Хит</span><img src="img/p1.webp" alt="Букет красных роз в крафтовой бумаге" loading="lazy"></div><div class="item__b"><h3>Красная классика</h3><p>25 красных роз 60&nbsp;см в крафте. Беспроигрышно на годовщину</p><div class="item__f"><b>4 900 ₽</b><button class="b b--sm b--line js-demo" data-msg="order" type="button">Заказать</button></div></div></article>
+          <article class="item" data-c="peony"><div class="item__ph"><img src="img/p2.webp" alt="Пышный букет розовых пионов" loading="lazy"></div><div class="item__b"><h3>Пионовое облако</h3><p>15 розовых пионов в белой плёнке и фатине</p><div class="item__f"><b>6 400 ₽</b><button class="b b--sm b--line js-demo" data-msg="order" type="button">Заказать</button></div></div></article>
+          <article class="item" data-c="roses"><div class="item__ph"><img src="img/p3.webp" alt="Розовые и белые розы со статицей" loading="lazy"></div><div class="item__b"><h3>Нежность</h3><p>Кустовые розы, статица и гипсофила. Для мамы или подруги</p><div class="item__f"><b>5 200 ₽</b><button class="b b--sm b--line js-demo" data-msg="order" type="button">Заказать</button></div></div></article>
+          <article class="item" data-c="roses"><div class="item__ph"><img src="img/p4.webp" alt="Красные розы с сиреневыми хризантемами" loading="lazy"></div><div class="item__b"><h3>Лиловый вечер</h3><p>Красные розы и сиреневые хризантемы, стоят до двух недель</p><div class="item__f"><b>3 800 ₽</b><button class="b b--sm b--line js-demo" data-msg="order" type="button">Заказать</button></div></div></article>
+          <article class="item" data-c="wild"><div class="item__ph"><img src="img/p5.webp" alt="Полевой букет с эвкалиптом" loading="lazy"></div><div class="item__b"><h3>Луг</h3><p>Сиреневый лимониум, эвкалипт и немного полевых — будто только что с луга</p><div class="item__f"><b>3 500 ₽</b><button class="b b--sm b--line js-demo" data-msg="order" type="button">Заказать</button></div></div></article>
+          <article class="item" data-c="peony"><div class="item__ph"><img src="img/p6.webp" alt="Розовые тюльпаны с атласной лентой" loading="lazy"></div><div class="item__b"><h3>Тюльпаны с лентой</h3><p>11 розовых тюльпанов и атласная лента. Самый недорогой в витрине</p><div class="item__f"><b>2 400 ₽</b><button class="b b--sm b--line js-demo" data-msg="order" type="button">Заказать</button></div></div></article>
+          <article class="item" data-c="peony"><div class="item__ph"><img src="img/p7.webp" alt="Мини-букет из пяти пионов в белой бумаге" loading="lazy"></div><div class="item__b"><h3>Пять пионов</h3><p>Маленький букет, когда хочется порадовать без повода</p><div class="item__f"><b>2 900 ₽</b><button class="b b--sm b--line js-demo" data-msg="order" type="button">Заказать</button></div></div></article>
+          <article class="item" data-c="wild"><div class="item__ph"><span class="tag tag--soft">Стоит полгода</span><img src="img/p8.webp" alt="Букет сухоцветов в стеклянной вазе" loading="lazy"></div><div class="item__b"><h3>Сухоцветы</h3><p>Сухоцветы и злаки в тёплых тонах. Воды не нужно</p><div class="item__f"><b>3 200 ₽</b><button class="b b--sm b--line js-demo" data-msg="order" type="button">Заказать</button></div></div></article>
+        </div>
+        <p class="note up">Цены и названия выдуманы для примера. На вашем сайте будут ваши букеты.</p>
+      </div>
+    </section>
+
+    <section class="sec sec--tint" id="how">
+      <div class="wrap">
+        <div class="head up"><p class="eyebrow">Как заказать</p><h2>Три шага&nbsp;— и цветы у двери</h2></div>
+        <ol class="steps">
+          <li class="up"><span>1</span><div><h3>Выбираете букет</h3><p>Из витрины выше или словами: «что-нибудь нежное на 3 000 ₽» — тоже подходит.</p></div></li>
+          <li class="up" style="--d:.08s"><span>2</span><div><h3>Пишете нам в ВК</h3><p>Адрес, время, имя получателя и текст открытки. Открытка — бесплатно.</p></div></li>
+          <li class="up" style="--d:.16s"><span>3</span><div><h3>Смотрите фото и ждёте курьера</h3><p>Присылаем снимок готового букета. После вашего «да» курьер выезжает и звонит получателю за 15 минут.</p></div></li>
+        </ol>
+        <div class="ship up">
+          <div><b>По городу</b><span>350 ₽, от 5 000 ₽ — бесплатно. Привезём в выбранный двухчасовой интервал</span></div>
+          <div><b>Срочно, за 90 минут</b><span>+250 ₽ к доставке. Если заказ до 19:30</span></div>
+          <div><b>Самовывоз</b><span>Бесплатно, ул. Садовая, 14. Букет будет готов через 30 минут</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="about">
+      <div class="wrap about">
+        <div class="about__ph up"><img src="img/about.webp" alt="Флорист собирает букет в мастерской" loading="lazy"></div>
+        <div>
+          <p class="eyebrow up">О нас</p>
+          <h2 class="up" style="--d:.06s">Нас четверо, и каждый букет мы собираем сами</h2>
+          <p class="up" style="--d:.12s">«Лепесток» открыли в 2021 году две подруги-флористки, Катя и Аня. Сейчас с нами ещё Лена и Марина. Цветы берём напрямую у оптовиков, без перекупщиков, поэтому розы у нас стоят 7–10 дней.</p>
+          <p class="up" style="--d:.16s">Если букет начал вянуть раньше, чем через три дня, пришлите фото — заменим бесплатно, без споров.</p>
+          <div class="stats up" style="--d:.2s">
+            <div><b data-n="5">5</b><span>лет работаем</span></div>
+            <div><b data-n="4">4</b><span>флориста</span></div>
+            <div><b data-n="2">2</b><span>поставки в неделю</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec--tint" id="faq">
+      <div class="wrap wrap--narrow">
+        <div class="head up"><p class="eyebrow">Вопросы</p><h2>Отвечаем заранее</h2></div>
+        <details class="up"><summary>Можно отправить букет анонимно?</summary><p>Да. Курьер не назовёт ваше имя, а в открытке будет только то, что вы сами напишете. Можно вообще без подписи.</p></details>
+        <details class="up"><summary>Как оплатить?</summary><p>Переводом или по ссылке после того, как увидите фото букета. При самовывозе — картой или наличными на месте.</p></details>
+        <details class="up"><summary>А если получателя не будет дома?</summary><p>Курьер звонит заранее. Если не дозвонимся, согласуем с вами другое время — повторная доставка в тот же день бесплатно.</p></details>
+        <details class="up"><summary>Сколько простоит букет?</summary><p>Розы и хризантемы — 7–10 дней, пионы и тюльпаны — 4–6. К каждому букету кладём пакетик подкормки и короткую памятку по уходу.</p></details>
+      </div>
+    </section>
+
+    <section class="sec sec--green" id="contacts">
+      <div class="wrap contact">
+        <div>
+          <p class="eyebrow up">Контакты</p>
+          <h2 class="up" style="--d:.06s">Закажите сегодня&nbsp;— привезём сегодня</h2>
+          <p class="up" style="--d:.12s">Принимаем заказы каждый день с 9:00 до 21:00. В ВК отвечаем минут за десять, по телефону — сразу.</p>
+          <p class="contact__addr up" style="--d:.16s">ул. Садовая, 14 · вход со двора, зелёная дверь</p>
+        </div>
+        <div class="contact__btns up" style="--d:.18s">
+          <a href="#" class="b b--white js-demo" data-msg="vk">Заказать в ВК</a>
+          <a href="#" class="b b--ghost js-demo" data-msg="call">Позвонить</a>
+          <a href="#" class="b b--ghost js-demo" data-msg="route">Как нас найти</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ftr">
+    <div class="wrap ftr__in">
+      <span class="logo logo--sm">Лепесток</span>
+      <span>Пример сайта цветочной мастерской. Название, адрес, цены и люди выдуманы.</span>
+      <a href="../../index.html#examples">Хочу такой сайт →</a>
+    </div>
+  </footer>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <span class="modal__ico">i</span>
+      <h3 id="modal-title">Это пример сайта</h3>
+      <p id="modal-text"></p>
+      <div class="modal__btns">
+        <a href="../../index.html#contact" class="b b--rose">Хочу такой сайт</a>
+        <button class="b b--line js-close" type="button">Понятно</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

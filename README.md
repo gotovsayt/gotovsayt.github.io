@@ -8,6 +8,9 @@
 - **Пример — сайт автосервиса «ТОРК»:** https://gotovsayt.github.io/demo/avtoservis/
 - **Пример — студия красоты «КОРА»:** https://gotovsayt.github.io/demo/salon/
 - **Пример — доставка суши и пиццы «ТЭНГУ»:** https://gotovsayt.github.io/demo/dostavka/
+- **Пример — магазин кофе «ШИРОТА»:** https://gotovsayt.github.io/demo/kofe/
+- **Пример — страница фотографа «ВЕТРОВ»:** https://gotovsayt.github.io/demo/fotograf/
+- **Пример — барбершоп «СТАЛЬ»:** https://gotovsayt.github.io/demo/barber/
 
 > Название, адрес, цены и отзывы в примерах выдуманы.
 

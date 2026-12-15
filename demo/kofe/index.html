@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ШИРОТА — обжарочная кофе, магазин зерна и посуды для заварки (пример сайта)</title>
+  <meta name="description" content="Пример интернет-магазина обжарочной кофе. Название, адрес, товары и цены выдуманы.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#F6F5F1">
+  <link rel="preload" href="../../assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%232B45C8'/%3E%3Cpath d='M4 13h24M3 19h26' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+</head>
+<body>
+  <div class="demo-bar">
+    <span>Это пример интернет-магазина · данные выдуманы</span>
+    <a href="../../index.html#examples">← На витрину</a>
+  </div>
+
+  <header class="hdr">
+    <div class="wrap hdr__in">
+      <a href="#top" class="brand" aria-label="ШИРОТА — на главную">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__name">ШИРОТА<small>обжарочная кофе</small></span>
+      </a>
+      <nav class="menu" id="menu">
+        <a href="#shop" data-jump="coffee">Кофе</a>
+        <a href="#shop" data-jump="gear">Для заварки</a>
+        <a href="#shop" data-jump="sets">Наборы</a>
+        <a href="#guide">Как выбрать</a>
+        <a href="#delivery">Доставка</a>
+      </nav>
+      <button class="cart-btn js-open-cart" type="button" id="cart-btn" aria-label="Корзина">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.3 10.4a2 2 0 0 1-2 1.6H8.3a2 2 0 0 1-2-1.6L5 8Z"/><path d="M9 8V7a3 3 0 0 1 6 0v1"/></svg>
+        <span class="cart-btn__sum" data-total>0 ₽</span>
+        <b class="cart-btn__count" data-count hidden>0</b>
+      </button>
+      <button class="burger" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Первый экран -->
+    <section class="hero">
+      <div class="wrap hero__in">
+        <div class="hero__text">
+          <p class="kicker up"><i class="dot"></i>Обжариваем каждый вторник</p>
+          <h1 class="up" style="--d:.08s">Кофе, обжаренный <em>на&nbsp;этой неделе</em></h1>
+          <p class="hero__lead up" style="--d:.16s">Зерно из Эфиопии, Колумбии, Кении и Бразилии. Смелем под вашу турку, кофемашину или воронку — и привезём за 1–2 дня.</p>
+          <div class="hero__btns up" style="--d:.24s">
+            <a href="#shop" class="b b--acc">Выбрать кофе</a>
+            <a href="#guide" class="b b--line">Подобрать за 2 вопроса</a>
+          </div>
+          <ul class="hero__facts up" style="--d:.32s">
+            <li><b>0 ₽</b><span>доставка от 3&nbsp;000&nbsp;₽</span></li>
+            <li><b>≤ 7 дней</b><span>с обжарки до вас</span></li>
+            <li><b>5 помолов</b><span>бесплатно</span></li>
+          </ul>
+        </div>
+        <div class="hero__pic up" style="--d:.12s">
+          <img src="img/hero.webp" alt="Воронка, стеклянный сервер и чаша с кофейными зёрнами" fetchpriority="high">
+          <svg class="stamp" viewBox="0 0 120 120" aria-hidden="true">
+            <defs><path id="circ" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs>
+            <text textLength="284" lengthAdjust="spacing"><textPath href="#circ" textLength="284" lengthAdjust="spacing">свежая обжарка · свежая обжарка ·</textPath></text>
+            <g class="stamp__bean" transform="rotate(30 60 60)"><ellipse cx="60" cy="60" rx="11" ry="15"/><path d="M60 45c-5 7 5 23 0 30"/></g>
+          </svg>
+          <div class="hero__note">
+            <span>Ближайшая обжарка</span>
+            <b data-roast-day>во вторник</b>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Бегущая строка вкусов -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__in">
+        <span>жасмин</span><span>молочный шоколад</span><span>чёрная смородина</span><span>карамель</span><span>бергамот</span><span>фундук</span><span>красное яблоко</span><span>какао</span>
+        <span>жасмин</span><span>молочный шоколад</span><span>чёрная смородина</span><span>карамель</span><span>бергамот</span><span>фундук</span><span>красное яблоко</span><span>какао</span>
+      </div>
+    </div>
+
+    <!-- Новинки и акция -->
+    <section class="news">
+      <div class="wrap news__in">
+        <article class="promo promo--big up">
+          <img src="img/promo.webp" alt="Набор для заварки и чаша с зёрнами" loading="lazy">
+          <div class="promo__txt">
+            <span class="tag">Новый урожай</span>
+            <h3>Кения Ньери&nbsp;— <span>−15%</span> в&nbsp;первую неделю</h3>
+            <p>Чёрная смородина и грейпфрут. Яркая, сочная, для воронки и аэропресса.</p>
+            <button class="b b--acc b--sm" type="button" data-open="4">Посмотреть</button>
+          </div>
+        </article>
+        <article class="promo promo--set up" style="--d:.08s">
+          <img src="img/set1.webp" alt="Белая воронка на стеклянном сервере" loading="lazy">
+          <div class="promo__txt">
+            <span class="tag tag--light">Подарок к празднику</span>
+            <h3>Набор «Первая воронка»</h3>
+            <p>Всё для первого утра: воронка, сервер, фильтры и пачка кофе.</p>
+            <button class="b b--white b--sm" type="button" data-open="12">Выгоднее на 670 ₽</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Каталог -->
+    <section class="sec" id="shop">
+      <div class="wrap">
+        <div class="sec__head sec__head--row">
+          <div>
+            <p class="kicker up">Магазин</p>
+            <h2 class="up" style="--d:.06s">Зерно и всё для заварки</h2>
+          </div>
+          <p class="sec__note up" style="--d:.1s">Цены в примере выдуманы. На вашем сайте вы сами меняете товары, фото и цены.</p>
+        </div>
+        <div class="tools">
+          <div class="cats" role="tablist" aria-label="Категории">
+            <button class="cat is-on" type="button" data-cat="all">Всё <small data-n="all"></small></button>
+            <button class="cat" type="button" data-cat="coffee">Кофе в зёрнах <small data-n="coffee"></small></button>
+            <button class="cat" type="button" data-cat="gear">Для заварки <small data-n="gear"></small></button>
+            <button class="cat" type="button" data-cat="sets">Наборы <small data-n="sets"></small></button>
+          </div>
+          <label class="sort">
+            <span>Сортировка</span>
+            <select id="sort" aria-label="Сортировка">
+              <option value="pop">Сначала популярные</option>
+              <option value="cheap">Сначала дешевле</option>
+              <option value="exp">Сначала дороже</option>
+              <option value="new">Сначала новинки</option>
+            </select>
+          </label>
+        </div>
+        <div class="grid" id="grid"><!-- карточки собирает script.js --></div>
+      </div>
+    </section>
+
+    <!-- Как выбрать -->
+    <section class="sec sec--tint" id="guide">
+      <div class="wrap guide">
+        <div class="guide__pic up">
+          <img src="img/grind.webp" alt="Молотый кофе в белой чаше" loading="lazy">
+          <div class="grindbar" aria-hidden="true">
+            <span>турка</span><span>эспрессо</span><span>воронка</span><span>френч-пресс</span>
+          </div>
+        </div>
+        <div class="guide__main">
+          <p class="kicker up">Как выбрать</p>
+          <h2 class="up" style="--d:.06s">Подберём кофе за&nbsp;2&nbsp;вопроса</h2>
+          <form class="quiz up" style="--d:.12s" id="quiz">
+            <fieldset>
+              <legend>1. В чём вы варите?</legend>
+              <div class="chips">
+                <label><input type="radio" name="how" value="turk" checked><span>Турка</span></label>
+                <label><input type="radio" name="how" value="espresso"><span>Кофемашина</span></label>
+                <label><input type="radio" name="how" value="filter"><span>Воронка</span></label>
+                <label><input type="radio" name="how" value="french"><span>Френч-пресс</span></label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>2. Какой вкус любите?</legend>
+              <div class="chips">
+                <label><input type="radio" name="taste" value="choc" checked><span>Шоколад и орехи</span></label>
+                <label><input type="radio" name="taste" value="bal"><span>Сбалансированный</span></label>
+                <label><input type="radio" name="taste" value="fruit"><span>Ягоды и цветы</span></label>
+              </div>
+            </fieldset>
+            <div class="match" id="match" aria-live="polite"><!-- результат --></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Доставка -->
+    <section class="sec" id="delivery">
+      <div class="wrap">
+        <div class="sec__head">
+          <p class="kicker up">Доставка и оплата</p>
+          <h2 class="up" style="--d:.06s">Свежий кофе у&nbsp;вас через 1–2 дня</h2>
+        </div>
+        <div class="dlv">
+          <div class="dlv__i up"><b>0 ₽</b><span>доставка по городу от 3&nbsp;000&nbsp;₽, до&nbsp;— 300&nbsp;₽</span></div>
+          <div class="dlv__i up" style="--d:.06s"><b>1–2 дня</b><span>курьером в удобный интервал</span></div>
+          <div class="dlv__i up" style="--d:.12s"><b>Самовывоз</b><span>из обжарочной, в тот же день</span></div>
+          <div class="dlv__i up" style="--d:.18s"><b>Карта, СБП</b><span>или наличными при получении</span></div>
+        </div>
+        <div class="steps">
+          <div class="steps__i up"><span>01</span><h3>Обжариваем по вторникам</h3><p>Небольшими партиями по 5 кг, поэтому зерно не лежит на складе месяцами.</p></div>
+          <div class="steps__i up" style="--d:.06s"><span>02</span><h3>Мелем после заказа</h3><p>Помол под ваш способ — бесплатно. Но в зёрнах кофе дольше остаётся ароматным.</p></div>
+          <div class="steps__i up" style="--d:.12s"><span>03</span><h3>Пачка с клапаном</h3><p>Пачка выпускает газ, но не пускает воздух. На ней дата обжарки.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="sec sec--tint" id="contacts">
+      <div class="wrap contacts">
+        <div>
+          <p class="kicker up">Обжарочная</p>
+          <h2 class="up" style="--d:.06s">Заходите на&nbsp;дегустацию</h2>
+          <dl class="up" style="--d:.12s">
+            <div><dt>Адрес</dt><dd>ул. Литейная, 14 <small>(пример адреса)</small></dd></div>
+            <div><dt>Работаем</dt><dd>Пн–Сб 10:00–20:00</dd></div>
+            <div><dt>Телефон</dt><dd><button class="linkbtn js-demo" type="button" data-msg="call">Показать номер</button></dd></div>
+          </dl>
+          <div class="contacts__btns up" style="--d:.18s">
+            <button class="b b--acc js-demo" type="button" data-msg="vk">Написать в ВК</button>
+            <button class="b b--line js-demo" type="button" data-msg="route">Как добраться</button>
+          </div>
+        </div>
+        <button class="map up js-demo" type="button" data-msg="route" aria-label="Схема проезда (пример)">
+          <svg viewBox="0 0 600 420" aria-hidden="true">
+            <rect width="600" height="420" fill="#ECEAE3"/>
+            <g stroke="#fff" stroke-width="26" fill="none" stroke-linecap="round"><path d="M-20 260 L620 220"/><path d="M190 -20 L230 440"/><path d="M440 -20 L410 440"/></g>
+            <g stroke="#F8F7F3" stroke-width="10" fill="none"><path d="M-20 90 L620 120"/><path d="M60 440 L110 -20"/></g>
+            <path d="M-20 360 C 120 330, 260 400, 620 350" stroke="#C9D4F5" stroke-width="30" fill="none"/>
+            <g fill="#E1DED5"><rect x="250" y="140" width="120" height="60" rx="8"/><rect x="40" y="130" width="120" height="80" rx="8"/><rect x="460" y="250" width="110" height="70" rx="8"/><rect x="250" y="270" width="110" height="60" rx="8"/></g>
+            <g class="pin"><circle cx="310" cy="170" r="34" fill="#2B45C8" opacity=".16"/><path d="M310 125c-17 0-30 13-30 30 0 22 30 50 30 50s30-28 30-50c0-17-13-30-30-30z" fill="#2B45C8"/><circle cx="310" cy="155" r="10" fill="#fff"/></g>
+          </svg>
+          <span class="map__label">Здесь будет ваша карта</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ftr">
+    <div class="wrap ftr__in">
+      <span class="brand brand--sm"><span class="brand__mark"></span><span class="brand__name">ШИРОТА</span></span>
+      <span>© ШИРОТА — пример сайта обжарочной. Название, адрес, товары и цены выдуманы.</span>
+      <a href="../../index.html#examples">Хочу такой сайт →</a>
+    </div>
+  </footer>
+
+  <!-- Плавающая корзина (телефон) -->
+  <button class="floatcart js-open-cart" type="button" hidden>
+    <span><b data-count>0</b> в корзине</span><span data-total>0 ₽</span>
+  </button>
+
+  <!-- Карточка товара -->
+  <div class="pd" id="pd" hidden>
+    <div class="pd__box" role="dialog" aria-modal="true" aria-labelledby="pd-name">
+      <button class="x pd__x js-close-pd" type="button" aria-label="Закрыть">×</button>
+      <div class="pd__img"><img id="pd-img" src="img/eth.webp" alt=""><span class="item__badge" id="pd-badge" hidden></span></div>
+      <div class="pd__body">
+        <p class="pd__origin" id="pd-origin"></p>
+        <h3 id="pd-name"></h3>
+        <p class="pd__notes" id="pd-notes"></p>
+        <p class="pd__desc" id="pd-desc"></p>
+        <div class="roast" id="pd-roast"></div>
+        <div class="opt" id="pd-opt1"></div>
+        <div class="opt" id="pd-opt2"></div>
+        <div class="pd__buy">
+          <div class="qty qty--lg" id="pd-qty"><button type="button" data-q="-1" aria-label="Меньше">−</button><span>1</span><button type="button" data-q="1" aria-label="Больше">+</button></div>
+          <button class="b b--acc pd__add" type="button" id="pd-add">В корзину · <span id="pd-price">0 ₽</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Корзина -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__shade js-close-cart"></div>
+    <aside class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+      <div class="drawer__head">
+        <h3 id="cart-title">Корзина <small data-count-label></small></h3>
+        <button class="x js-close-cart" type="button" aria-label="Закрыть">×</button>
+      </div>
+      <div class="freebar" id="freebar" hidden>
+        <p id="free-text"></p>
+        <div class="freebar__track"><i id="free-fill"></i></div>
+      </div>
+      <div class="drawer__body">
+        <div class="cart-empty" id="cart-empty">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.3 10.4a2 2 0 0 1-2 1.6H8.3a2 2 0 0 1-2-1.6L5 8Z"/><path d="M9 8V7a3 3 0 0 1 6 0v1"/></svg>
+          <p>В корзине пока пусто</p>
+          <button class="b b--line js-close-cart" type="button">Перейти в магазин</button>
+        </div>
+        <ul class="cart-list" id="cart-list"></ul>
+        <form class="order" id="order" hidden novalidate>
+          <h4>Оформление</h4>
+          <p class="order__demo">Это пример: заказ никуда не отправится. Поля можно не заполнять, настоящие данные вводить не нужно.</p>
+          <div class="seg"><label><input type="radio" name="way" value="delivery" checked><span>Доставка</span></label><label><input type="radio" name="way" value="pickup"><span>Самовывоз</span></label></div>
+          <input name="name" placeholder="Имя" autocomplete="off">
+          <input name="phone" type="tel" placeholder="Телефон" autocomplete="off">
+          <input name="addr" placeholder="Улица, дом, квартира" autocomplete="off" class="js-addr">
+          <p class="order__pick js-pick" hidden>Заберите заказ в обжарочной: ул. Литейная, 14, Пн–Сб 10:00–20:00. Пришлём сообщение, когда всё будет готово.</p>
+          <div class="seg seg--3 js-addr"><label><input type="radio" name="when" value="Завтра" checked><span>Завтра</span></label><label><input type="radio" name="when" value="Послезавтра"><span>Послезавтра</span></label><label><input type="radio" name="when" value="В выходные"><span>В выходные</span></label></div>
+          <div class="seg"><label><input type="radio" name="pay" value="Картой / СБП" checked><span>Картой / СБП</span></label><label><input type="radio" name="pay" value="Наличными"><span>Наличными</span></label></div>
+        </form>
+      </div>
+      <div class="drawer__foot" id="cart-foot" hidden>
+        <div class="sumrow"><span>Товары</span><span data-sub>0 ₽</span></div>
+        <div class="sumrow"><span>Доставка</span><span data-dlv>300 ₽</span></div>
+        <div class="sumrow sumrow--total"><span>Итого</span><span data-grand>0 ₽</span></div>
+        <button class="b b--acc b--block" form="order" type="submit">Оформить заказ</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Окно «это пример» -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <span class="modal__ico">i</span>
+      <h3 id="modal-title">Это пример сайта</h3>
+      <p id="modal-text"></p>
+      <div class="modal__order" id="modal-order" hidden></div>
+      <div class="modal__btns">
+        <a href="../../index.html#contact" class="b b--acc">Хочу такой сайт</a>
+        <button class="b b--line js-close" type="button">Понятно</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

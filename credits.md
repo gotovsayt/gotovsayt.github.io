@@ -51,5 +51,68 @@
 - Manrope — лицензия SIL Open Font License (бесплатно, в том числе для коммерции). Пакет @fontsource-variable/manrope.
 - Cormorant Garamond (заголовки салона) — SIL Open Font License. Пакет @fontsource/cormorant-garamond.
 
+## Фото в демо фотографа «ВЕТРОВ» (`demo/fotograf/img/`) — Pexels
+| Файл | Фото |
+|---|---|
+| hero.webp | https://www.pexels.com/photo/41594788/ |
+| about.webp | https://www.pexels.com/photo/39714822/ |
+| g1.webp | https://www.pexels.com/photo/9899429/ |
+| g2.webp | https://www.pexels.com/photo/30266221/ |
+| g3.webp | https://www.pexels.com/photo/30266220/ |
+| g4.webp | https://www.pexels.com/photo/40513217/ |
+| g5.webp | https://www.pexels.com/photo/30266189/ |
+| g6.webp | https://www.pexels.com/photo/19776663/ |
+| g7.webp | https://www.pexels.com/photo/33867523/ |
+| g8.webp | https://www.pexels.com/photo/40495567/ |
+| g9.webp | https://www.pexels.com/photo/41271490/ |
+| g10.webp | https://www.pexels.com/photo/31987756/ |
+
+## Фото в демо цветочной мастерской «Лепесток» (`demo/cvety/img/`) — Pexels
+| Файл | Фото |
+|---|---|
+| hero.webp | https://www.pexels.com/photo/19140920/ |
+| about.webp | https://www.pexels.com/photo/5410124/ |
+| p1.webp | https://www.pexels.com/photo/38160259/ |
+| p2.webp | https://www.pexels.com/photo/15801495/ |
+| p3.webp | https://www.pexels.com/photo/35423452/ |
+| p4.webp | https://www.pexels.com/photo/41499986/ |
+| p5.webp | https://www.pexels.com/photo/7498862/ |
+| p6.webp | https://www.pexels.com/photo/11116395/ |
+| p7.webp | https://www.pexels.com/photo/3392982/ |
+| p8.webp | https://www.pexels.com/photo/32845180/ |
+
+## Фото в демо барбершопа «СТАЛЬ» (`demo/barber/img/`) — Pexels
+| Файл | Фото |
+|---|---|
+| hero.webp | https://www.pexels.com/photo/9992819/ |
+| s1.webp | https://www.pexels.com/photo/7518723/ |
+| s2.webp | https://www.pexels.com/photo/3998417/ |
+| s3.webp | https://www.pexels.com/photo/7697441/ |
+| s4.webp | https://www.pexels.com/photo/2521978/ |
+| team.webp | https://www.pexels.com/photo/7697285/ |
+| g1.webp | https://www.pexels.com/photo/10003357/ |
+| g2.webp | https://www.pexels.com/photo/4625621/ |
+| g3.webp | https://www.pexels.com/photo/10024234/ |
+| g4.webp | https://www.pexels.com/photo/9992820/ |
+
+## Фото в демо обжарочной «ШИРОТА» (`demo/kofe/img/`) — Pexels, серия Cup of Couple
+| Файл | Фото |
+|---|---|
+| hero.webp | https://www.pexels.com/photo/7658347/ |
+| promo.webp | https://www.pexels.com/photo/7658346/ |
+| set1.webp | https://www.pexels.com/photo/7658102/ |
+| set2.webp | https://www.pexels.com/photo/7658169/ |
+| eth.webp | https://www.pexels.com/photo/7657841/ |
+| col.webp | https://www.pexels.com/photo/7658162/ |
+| bra.webp | https://www.pexels.com/photo/7657848/ |
+| ken.webp | https://www.pexels.com/photo/7658336/ |
+| blend.webp | https://www.pexels.com/photo/7658171/ |
+| v60.webp | https://www.pexels.com/photo/7658170/ |
+| server.webp | https://www.pexels.com/photo/7658333/ |
+| kettle.webp | https://www.pexels.com/photo/7658100/ |
+| cup.webp | https://www.pexels.com/photo/7658326/ |
+| filters.webp | https://www.pexels.com/photo/7658111/ |
+| grind.webp | https://www.pexels.com/photo/7658348/ |
+
 ## Скриншоты демо на витрине (`assets/img/`)
 Сделаны с нашего же демо-сайта. Если меняешь демо — скриншоты надо переснять (попроси Claude).

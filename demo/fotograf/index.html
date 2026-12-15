@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Артём Ветров — фотограф (пример сайта)</title>
+  <meta name="description" content="Пример сайта фотографа-одностраничника. Имя и данные выдуманы.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preload" href="../../assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23fff' stroke-width='2.5'/%3E%3C/svg%3E">
+</head>
+<body id="top">
+  <div class="demo-bar">
+    <span>Это пример сайта фотографа (формат «Старт») · данные выдуманы</span>
+    <a href="../../index.html#examples">← На витрину</a>
+  </div>
+
+  <header class="hdr">
+    <div class="wrap hdr__in">
+      <a href="#top" class="logo" aria-label="Артём Ветров — в начало страницы">ВЕТРОВ<small>фотограф</small></a>
+      <nav class="menu" id="menu">
+        <a href="#works">Работы</a>
+        <a href="#prices">Цены</a>
+        <a href="#about">Обо мне</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a href="#" class="b b--dark b--sm hdr__cta js-demo" data-msg="vk">Узнать дату</a>
+      <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img class="hero__img" src="img/hero.webp" alt="Жених и невеста у озера в летнем лесу" width="1800" height="2700">
+      <div class="hero__shade"></div>
+      <div class="wrap hero__in">
+        <p class="eyebrow up">Свадьбы · семьи · портреты</p>
+        <h1 class="up" style="--d:.08s">Снимаю людей, а&nbsp;не&nbsp;позы</h1>
+        <p class="hero__lead up" style="--d:.16s">Подскажу, куда встать и что делать с руками, а дальше просто ловлю моменты. Первые 10 фото присылаю уже на следующий день.</p>
+        <div class="hero__btns up" style="--d:.24s">
+          <a href="#works" class="b b--white">Смотреть работы</a>
+          <a href="#" class="b b--ghost js-demo" data-msg="vk">Свободна ли моя дата?</a>
+        </div>
+      </div>
+      <p class="hero__cap">Свадьба у озера · сентябрь</p>
+    </section>
+
+    <section class="sec" id="works">
+      <div class="wrap">
+        <div class="head head--row up">
+          <div>
+            <p class="eyebrow">Работы</p>
+            <h2>Кадры из съёмок этого года</h2>
+          </div>
+          <p class="head__lead">Нажмите на фото, чтобы открыть крупно. Полные галереи пришлю в ВК&nbsp;— по ним лучше видно, как я работаю весь день.</p>
+        </div>
+        <div class="chips up" id="chips" role="group" aria-label="Фильтр работ">
+          <button class="chip is-on" data-f="all" type="button" aria-pressed="true">Все</button>
+          <button class="chip" data-f="wed" type="button" aria-pressed="false">Свадьбы</button>
+          <button class="chip" data-f="love" type="button" aria-pressed="false">Love story</button>
+          <button class="chip" data-f="fam" type="button" aria-pressed="false">Семья</button>
+          <button class="chip" data-f="port" type="button" aria-pressed="false">Портреты</button>
+        </div>
+        <div class="grid" id="grid">
+          <figure data-c="wed"><button type="button" class="ph" data-cap="Свадьба · сборы невесты, август"><img src="img/g9.webp" alt="Невеста в кружевном платье утром перед свадьбой" loading="lazy"></button></figure>
+          <figure data-c="love"><button type="button" class="ph" data-cap="Love story · луг за городом, июль"><img src="img/g2.webp" alt="Пара смеётся на лугу" loading="lazy"></button></figure>
+          <figure data-c="port"><button type="button" class="ph" data-cap="Портрет · вечерний свет"><img src="img/g7.webp" alt="Портрет девушки в тёплом вечернем свете" loading="lazy"></button></figure>
+          <figure data-c="fam" class="wide"><button type="button" class="ph" data-cap="Семья · прогулка в парке, июнь"><img src="img/g4.webp" alt="Семья с сыном в парке" loading="lazy"></button></figure>
+          <figure data-c="wed"><button type="button" class="ph" data-cap="Свадьба · у окна перед выходом"><img src="img/g1.webp" alt="Невеста у окна с фатой" loading="lazy"></button></figure>
+          <figure data-c="fam"><button type="button" class="ph" data-cap="Семья · двое малышей и плед"><img src="img/g5.webp" alt="Чёрно-белое фото семьи с детьми на траве" loading="lazy"></button></figure>
+          <figure data-c="love"><button type="button" class="ph" data-cap="Love story · тот же вечер, чуть позже"><img src="img/g3.webp" alt="Пара обнимается на закате" loading="lazy"></button></figure>
+          <figure data-c="port"><button type="button" class="ph" data-cap="Портрет · студия на Заводской"><img src="img/g8.webp" alt="Портрет светловолосой девушки на фоне старой двери" loading="lazy"></button></figure>
+          <figure data-c="port"><button type="button" class="ph" data-cap="Портрет · дома у окна"><img src="img/g10.webp" alt="Портрет девушки у деревянного окна" loading="lazy"></button></figure>
+          <figure data-c="fam" class="wide"><button type="button" class="ph" data-cap="Семья · три поколения, юбилей бабушки"><img src="img/g6.webp" alt="Большая семья из трёх поколений" loading="lazy"></button></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec--soft" id="prices">
+      <div class="wrap">
+        <div class="head up">
+          <p class="eyebrow">Съёмки и цены</p>
+          <h2>Три формата, без скрытых доплат</h2>
+        </div>
+        <div class="plans">
+          <article class="plan up">
+            <h3>Мини</h3>
+            <p class="plan__for">Портрет или love story на одной локации</p>
+            <p class="plan__price">6 000 ₽</p>
+            <ul><li>1 час съёмки</li><li>25 фото в обработке</li><li>Готово за 5 дней</li></ul>
+            <a href="#" class="b b--line js-demo" data-msg="vk">Спросить про дату</a>
+          </article>
+          <article class="plan plan--main up" style="--d:.08s">
+            <span class="plan__tag">Чаще всего берут</span>
+            <h3>Стандарт</h3>
+            <p class="plan__for">Семья, пара или съёмка с детьми</p>
+            <p class="plan__price">11 000 ₽</p>
+            <ul><li>2 часа, можно две локации</li><li>50 фото в обработке</li><li>Помогу с образами и местом</li><li>Готово за 7 дней</li></ul>
+            <a href="#" class="b b--white js-demo" data-msg="vk">Спросить про дату</a>
+          </article>
+          <article class="plan up" style="--d:.16s">
+            <h3>Свадебный день</h3>
+            <p class="plan__for">От сборов до первого танца</p>
+            <p class="plan__price">35 000 ₽</p>
+            <ul><li>8 часов съёмки</li><li>От 300 фото, 10 из них — в печать</li><li>30 фото через 3 дня, чтобы было что показать гостям</li><li>Вся галерея — через 3 недели</li></ul>
+            <a href="#" class="b b--line js-demo" data-msg="vk">Спросить про дату</a>
+          </article>
+        </div>
+        <p class="note up">Дополнительный час — 4 000 ₽. По городу приезжаю бесплатно. Цены в примере выдуманы: на вашем сайте будут ваши форматы и стоимость.</p>
+      </div>
+    </section>
+
+    <section class="sec" id="about">
+      <div class="wrap about">
+        <div class="about__ph up"><img src="img/about.webp" alt="Артём с камерой" loading="lazy"></div>
+        <div class="about__tx">
+          <p class="eyebrow up">Обо мне</p>
+          <h2 class="up" style="--d:.06s">Привет, я Артём</h2>
+          <p class="up" style="--d:.12s">Фотографирую с 2017 года. Начинал с репортажей для районной газеты, потом друзья позвали снимать их свадьбу, и понеслось.</p>
+          <p class="up" style="--d:.15s">Больше всего люблю съёмки с детьми и собаками: с ними не бывает двух одинаковых кадров. Если вы «не умеете позировать», это нормально, так говорят девять человек из десяти. Через 10 минут об этом забывают все.</p>
+          <dl class="facts up" style="--d:.18s">
+            <div><dt>Возраст</dt><dd>31 год</dd></div>
+            <div><dt>Камера</dt><dd>Sony A7 IV</dd></div>
+            <div><dt>Запасная камера</dt><dd>всегда с собой</dd></div>
+            <div><dt>Галерея</dt><dd>храню фото год</dd></div>
+          </dl>
+          <div class="stats up" style="--d:.22s">
+            <div><b data-n="86">86</b><span>свадеб</span></div>
+            <div><b data-n="240">240</b><span>семейных и личных съёмок</span></div>
+            <div><b data-n="3">3</b><span>съёмки в неделю, не больше</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec--soft" id="process">
+      <div class="wrap">
+        <div class="head up"><p class="eyebrow">Как проходит</p><h2>От сообщения до фото&nbsp;— четыре шага</h2></div>
+        <ol class="steps">
+          <li class="up"><span>01</span><h3>Вы пишете</h3><p>Дату, формат и пару слов о себе. Отвечаю в течение двух часов.</p></li>
+          <li class="up" style="--d:.06s"><span>02</span><h3>Созваниваемся</h3><p>15 минут: где снимать, во сколько и что надеть. Предоплата 30% закрепляет дату.</p></li>
+          <li class="up" style="--d:.12s"><span>03</span><h3>Снимаем</h3><p>Подсказываю каждое движение и не тороплю. Неловко бывает только первые минуты.</p></li>
+          <li class="up" style="--d:.18s"><span>04</span><h3>Получаете фото</h3><p>Первые 10 — на следующий день, остальные — ссылкой на онлайн-галерею.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="sec" id="faq">
+      <div class="wrap wrap--narrow">
+        <div class="head up"><p class="eyebrow">Вопросы</p><h2>Что обычно спрашивают</h2></div>
+        <details class="up"><summary>Нужна ли предоплата?</summary><p>Да, 30%. После неё я не беру на этот день другие съёмки. Остальное — в день съёмки, переводом или наличными.</p></details>
+        <details class="up"><summary>А если пойдёт дождь?</summary><p>Перенесём на ближайший свободный день без доплаты. Или снимем в студии: помогу выбрать и забронировать, аренду оплачиваете вы.</p></details>
+        <details class="up"><summary>Я совсем не фотогеничный. Получится?</summary><p>Получится. Я подсказываю каждое движение, а лучшие кадры обычно случаются между позами — когда вы смеётесь или поправляете волосы.</p></details>
+        <details class="up"><summary>Можно взять детей или собаку?</summary><p>Конечно, это мои любимые съёмки. Если ребёнку меньше трёх, снимаем утром или вечером после дневного сна: так спокойнее всем.</p></details>
+        <details class="up"><summary>Сколько ждать фотографии?</summary><p>Мини — 5 дней, Стандарт — 7, свадьба — 3 недели. Первые кадры пришлю на следующий день после съёмки.</p></details>
+        <details class="up"><summary>Отдаёте исходники?</summary><p>Файлы RAW не отдаю. Но все удачные кадры, которые не вошли в обработку, отдаю бесплатно с лёгкой цветокоррекцией.</p></details>
+      </div>
+    </section>
+
+    <section class="sec sec--dark" id="contacts">
+      <div class="wrap contact">
+        <div>
+          <p class="eyebrow up">Контакты</p>
+          <h2 class="up" style="--d:.06s">Напишите дату&nbsp;— скажу, свободна ли она</h2>
+          <p class="up" style="--d:.12s">Отвечаю в течение двух часов, вечером — до 22:00. Летние субботы обычно разбирают к марту, так что про свадьбу лучше писать заранее.</p>
+        </div>
+        <div class="contact__btns up" style="--d:.18s">
+          <a href="#" class="b b--white js-demo" data-msg="vk">Написать в ВК</a>
+          <a href="#" class="b b--ghost js-demo" data-msg="call">Позвонить</a>
+          <a href="#" class="b b--ghost js-demo" data-msg="album">Все альбомы в ВК</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ftr">
+    <div class="wrap ftr__in">
+      <span class="logo logo--sm">ВЕТРОВ</span>
+      <span>Пример сайта фотографа. Имя, цены и истории выдуманы, фото — с Pexels.</span>
+      <a href="../../index.html#examples">Хочу такой сайт →</a>
+    </div>
+  </footer>
+
+  <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Просмотр фото">
+    <button class="lb__x" type="button" aria-label="Закрыть">✕</button>
+    <button class="lb__n lb__n--p" type="button" aria-label="Предыдущее фото">‹</button>
+    <figure><img id="lb-img" alt=""><figcaption><span id="lb-cap"></span><span class="lb__count" id="lb-count"></span></figcaption></figure>
+    <button class="lb__n lb__n--n" type="button" aria-label="Следующее фото">›</button>
+  </div>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <span class="modal__ico">i</span>
+      <h3 id="modal-title">Это пример сайта</h3>
+      <p id="modal-text"></p>
+      <div class="modal__btns">
+        <a href="../../index.html#contact" class="b b--dark">Хочу такой сайт</a>
+        <button class="b b--line js-close" type="button">Понятно</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

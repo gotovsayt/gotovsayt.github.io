@@ -117,13 +117,81 @@
         </div>
 
         <div class="tabs reveal" role="tablist" style="--d:.16s">
-          <button class="tab is-active" role="tab" aria-selected="true" data-tab="services">Услуги</button>
-          <button class="tab" role="tab" aria-selected="false" data-tab="food">Еда и доставка</button>
+          <button class="tab is-active" role="tab" aria-selected="true" data-tab="start">Старт</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="business">Бизнес</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="max">Максимум</button>
           <span class="tabs__ink" aria-hidden="true"></span>
         </div>
 
-        <!-- Услуги -->
-        <div class="tab-panel is-active" data-panel="services">
+        <!-- Старт -->
+        <div class="tab-panel is-active" data-panel="start">
+          <article class="showcase reveal" id="fotograf">
+            <div class="showcase__devices">
+              <div class="laptop" data-parallax="-0.03">
+                <div class="laptop__screen">
+                  <div class="laptop__bar"><i></i><i></i><i></i><span>vetrov-demo · фотограф</span></div>
+                  <a href="demo/fotograf/index.html" class="laptop__view shot" aria-label="Открыть пример страницы фотографа">
+                    <img src="assets/img/demo-fotograf-desktop.webp" alt="Пример страницы фотографа на компьютере" loading="lazy">
+                  </a>
+                </div>
+                <div class="laptop__base"></div>
+              </div>
+              <div class="phone phone--small" data-parallax="0.05">
+                <div class="phone__screen shot">
+                  <img src="assets/img/demo-fotograf-mobile.webp" alt="Пример страницы фотографа на телефоне" loading="lazy">
+                </div>
+              </div>
+            </div>
+            <div class="showcase__text">
+              <span class="tag">Одностраничный · о себе</span>
+              <h3>«ВЕТРОВ» — страница фотографа</h3>
+              <dl class="task">
+                <div><dt>Задача</dt><dd>Показать работы, цены и самого фотографа, чтобы ему писали уже с датой, а не с вопросом «сколько стоит?».</dd></div>
+                <div><dt>Что сделано</dt><dd>Галерея с фильтром, фото листаются на весь экран, три формата съёмки с ценами, рассказ о себе, как проходит съёмка, ответы на частые вопросы.</dd></div>
+              </dl>
+              <ul class="ticks">
+                <li>Вся информация на одной странице</li>
+                <li>Фото можно листать пальцем</li>
+              </ul>
+              <a href="demo/fotograf/index.html" class="btn btn--gold">Открыть пример <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="showcase showcase--flip reveal" id="barber">
+            <div class="showcase__devices">
+              <div class="laptop" data-parallax="-0.03">
+                <div class="laptop__screen">
+                  <div class="laptop__bar"><i></i><i></i><i></i><span>stal-demo · барбершоп</span></div>
+                  <a href="demo/barber/index.html" class="laptop__view shot" aria-label="Открыть пример сайта барбершопа">
+                    <img src="assets/img/demo-barber-desktop.webp" alt="Пример сайта барбершопа на компьютере" loading="lazy">
+                  </a>
+                </div>
+                <div class="laptop__base"></div>
+              </div>
+              <div class="phone phone--small" data-parallax="0.05">
+                <div class="phone__screen shot">
+                  <img src="assets/img/demo-barber-mobile.webp" alt="Пример сайта барбершопа на телефоне" loading="lazy">
+                </div>
+              </div>
+            </div>
+            <div class="showcase__text">
+              <span class="tag">Одностраничный · заведение</span>
+              <h3>«СТАЛЬ» — страница барбершопа</h3>
+              <dl class="task">
+                <div><dt>Задача</dt><dd>Показать заведение, услуги и цены, чтобы человек сразу видел, открыто ли сейчас, и писал на запись.</dd></div>
+                <div><dt>Что сделано</dt><dd>Прайс с фото, о барбершопе, работы, часы работы и адрес. Сайт сам показывает «Открыто сейчас» или «Закрыто».</dd></div>
+              </dl>
+              <ul class="ticks">
+                <li>Всё на одной странице</li>
+                <li>Запись — в ВК, одним нажатием</li>
+              </ul>
+              <a href="demo/barber/index.html" class="btn btn--gold">Открыть пример <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Бизнес -->
+        <div class="tab-panel" data-panel="business" hidden>
           <article class="showcase reveal" id="avtoservis">
             <div class="showcase__devices">
               <div class="laptop" data-parallax="-0.03">
@@ -189,8 +257,8 @@
           </article>
         </div>
 
-        <!-- Еда -->
-        <div class="tab-panel" data-panel="food" hidden>
+        <!-- Максимум -->
+        <div class="tab-panel" data-panel="max" hidden>
           <article class="showcase reveal" id="dostavka">
             <div class="showcase__devices">
               <div class="laptop" data-parallax="-0.03">
@@ -220,6 +288,38 @@
                 <li>Заказ приходит владельцу в ВК</li>
               </ul>
               <a href="demo/dostavka/index.html" class="btn btn--gold">Открыть пример <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="showcase showcase--flip reveal" id="kofe">
+            <div class="showcase__devices">
+              <div class="laptop" data-parallax="-0.03">
+                <div class="laptop__screen">
+                  <div class="laptop__bar"><i></i><i></i><i></i><span>shirota-demo · обжарочная кофе</span></div>
+                  <a href="demo/kofe/index.html" class="laptop__view shot" aria-label="Открыть пример интернет-магазина кофе">
+                    <img src="assets/img/demo-kofe-desktop.webp" alt="Пример интернет-магазина обжарочной кофе на компьютере" loading="lazy">
+                  </a>
+                </div>
+                <div class="laptop__base"></div>
+              </div>
+              <div class="phone phone--small" data-parallax="0.05">
+                <div class="phone__screen shot">
+                  <img src="assets/img/demo-kofe-mobile.webp" alt="Пример интернет-магазина кофе на телефоне" loading="lazy">
+                </div>
+              </div>
+            </div>
+            <div class="showcase__text">
+              <span class="tag">Интернет-магазин</span>
+              <h3>«ШИРОТА» — магазин обжарочной кофе</h3>
+              <dl class="task">
+                <div><dt>Задача</dt><dd>Продавать зерно и посуду прямо с сайта: покупатель сам выбирает вес и помол, видит цену и оформляет заказ без переписки.</dd></div>
+                <div><dt>Что сделано</dt><dd>Каталог с фото, категориями и сортировкой, карточка товара с вариантами, корзина с порогом бесплатной доставки, оформление, акции, подбор кофе за 2 вопроса.</dd></div>
+              </dl>
+              <ul class="ticks">
+                <li>Работающая корзина — попробуйте</li>
+                <li>Товары и цены владелец меняет сам</li>
+              </ul>
+              <a href="demo/kofe/index.html" class="btn btn--gold">Открыть пример <span aria-hidden="true">→</span></a>
             </div>
           </article>
         </div>
@@ -262,15 +362,15 @@
           </article>
 
           <article class="plan card--glow reveal" style="--d:.16s">
-            <h3 class="plan__name">Доставка</h3>
-            <p class="plan__for">Кафе и доставка еды</p>
-            <p class="plan__days">готово за <span data-days="delivery">7–14</span> дней</p>
+            <h3 class="plan__name">Максимум</h3>
+            <p class="plan__for">Магазин или доставка с корзиной</p>
+            <p class="plan__days">готово за <span data-days="max">7–14</span> дней</p>
             <ul class="ticks">
-              <li>Меню с фото и корзина</li>
+              <li>Каталог с фото и корзина</li>
               <li>Заказ приходит вам в ВК</li>
-              <li>Сами меняете меню и цены</li>
+              <li>Сами меняете каталог и цены</li>
             </ul>
-            <a href="#contact" class="btn btn--ghost btn--block js-pick" data-plan="Доставка">Выбрать</a>
+            <a href="#contact" class="btn btn--ghost btn--block js-pick" data-plan="Максимум">Выбрать</a>
           </article>
         </div>
 
@@ -361,7 +461,7 @@
           <details class="reveal"><summary>Что входит в работу?</summary><div class="faq__a"><p>Дизайн, тексты, подключение домена, два круга правок и <span data-c="fixDays">30</span> дней исправлений после запуска. Условия и стоимость обсудим лично — я называю их до начала работы.</p></div></details>
           <details class="reveal"><summary>Что платить потом?</summary><div class="faq__a"><p>Только хостинг и домен — платите напрямую хостингу, без наценки и абонплаты мне.</p></div></details>
           <details class="reveal"><summary>На кого будет оформлен сайт?</summary><div class="faq__a"><p>На вас: домен, хостинг и все доступы. Если захотите уйти к другому разработчику — сайт останется вашим.</p></div></details>
-          <details class="reveal"><summary>Кто будет менять цены и фото?</summary><div class="faq__a"><p>В пакете «Доставка» — вы сами, через простое управление. В остальных пакетах — я по вашей просьбе.</p></div></details>
+          <details class="reveal"><summary>Кто будет менять цены и фото?</summary><div class="faq__a"><p>В пакете «Максимум» — вы сами, через простое управление. В остальных пакетах — я по вашей просьбе.</p></div></details>
           <details class="reveal"><summary>Чем вы отличаетесь от студии?</summary><div class="faq__a"><p>Вы работаете напрямую со мной: нет менеджеров, офиса и лишних согласований. Сайты простые и понятные — без того, что вам не нужно.</p></div></details>
           <details class="reveal"><summary>Что нужно от меня?</summary><div class="faq__a"><p>Название, услуги и цены, фото, адрес и контакты. Если чего-то нет — подскажу, как быстро собрать.</p></div></details>
           <details class="reveal"><summary>А если не понравится?</summary><div class="faq__a"><p>Вы видите готовый сайт до окончательной оплаты, и у вас есть два круга правок. Оплата: <span data-c="payment">50% перед стартом, 50% после запуска</span>.</p></div></details>

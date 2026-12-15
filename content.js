@@ -21,7 +21,7 @@ window.SITE = {
   packages: [
     { id: "start",    price: 5000,  from: true, days: "3–5" },
     { id: "business", price: 9000,  from: true, days: "5–7" },
-    { id: "delivery", price: 15000, from: true, days: "7–14" }
+    { id: "max",      price: 15000, from: true, days: "7–14" }
   ],
 
   // Сколько дней бесплатно исправляю недочёты после запуска
