@@ -121,21 +121,21 @@
             <button class="price__tab" data-p="1">Ремонт</button>
             <button class="price__tab" data-p="2">Шины и колёса</button>
           </div>
-          <div class="price__list is-on" data-pl="0">
+          <div class="price__list is-on" data-pl="0" data-group="Обслуживание">
             <div class="row"><span>Замена масла в двигателе</span><i></i><b>от 800 ₽</b></div>
             <div class="row"><span>Замена воздушного и салонного фильтров</span><i></i><b>от 500 ₽</b></div>
             <div class="row"><span>Замена свечей зажигания</span><i></i><b>от 900 ₽</b></div>
             <div class="row"><span>Замена тормозной жидкости</span><i></i><b>от 1 200 ₽</b></div>
             <div class="row"><span>Заправка кондиционера</span><i></i><b>от 2 000 ₽</b></div>
           </div>
-          <div class="price__list" data-pl="1" hidden>
+          <div class="price__list" data-pl="1" data-group="Ремонт" hidden>
             <div class="row"><span>Замена тормозных колодок (ось)</span><i></i><b>от 1 500 ₽</b></div>
             <div class="row"><span>Замена амортизатора</span><i></i><b>от 1 800 ₽</b></div>
             <div class="row"><span>Замена ремня ГРМ</span><i></i><b>от 6 500 ₽</b></div>
             <div class="row"><span>Замена сцепления</span><i></i><b>от 7 000 ₽</b></div>
             <div class="row"><span>Ремонт системы охлаждения</span><i></i><b>от 2 500 ₽</b></div>
           </div>
-          <div class="price__list" data-pl="2" hidden>
+          <div class="price__list" data-pl="2" data-group="Шины и колёса" hidden>
             <div class="row"><span>Сезонная замена колёс (R13–R16)</span><i></i><b>от 1 600 ₽</b></div>
             <div class="row"><span>Сезонная замена колёс (R17–R20)</span><i></i><b>от 2 400 ₽</b></div>
             <div class="row"><span>Развал-схождение</span><i></i><b>2 200 ₽</b></div>
@@ -302,6 +302,8 @@
     </div>
   </div>
 
+  <script>window.SHEET_URL = "prices.csv";</script>
+  <script src="../../assets/js/sheet.js" defer></script>
   <script src="script.js" defer></script>
 </body>
 </html>

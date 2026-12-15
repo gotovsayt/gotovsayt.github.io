@@ -250,3 +250,8 @@ p { margin: 0; }
   *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
   .js .up { opacity: 1; transform: none; }
 }
+/* Узкие экраны (320 px): плашка преимуществ не вылезает, логотип удобно нажимать */
+.strip__in div { min-width: 0; }
+.brand { min-height: 44px; }
+.brand--sm { min-height: 0; }
+@media (max-width: 360px) { .strip__in div { padding: 16px 14px; } .strip b { font-size: 15px; } .strip span { font-size: 13px; } }

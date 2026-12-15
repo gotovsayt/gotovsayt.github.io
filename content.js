@@ -20,7 +20,6 @@ window.SITE = {
   // Пакеты. Цены «от»: точную сумму Роман называет после разговора с клиентом
   packages: [
     { id: "start",    price: 5000,  from: true, days: "3–5" },
-    { id: "business", price: 9000,  from: true, days: "5–7" },
     { id: "max",      price: 15000, from: true, days: "7–14" }
   ],
 

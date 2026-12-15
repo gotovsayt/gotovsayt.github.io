@@ -86,14 +86,14 @@
           <h2>Три формата, без скрытых доплат</h2>
         </div>
         <div class="plans">
-          <article class="plan up">
+          <article class="plan up" data-name="Мини">
             <h3>Мини</h3>
             <p class="plan__for">Портрет или love story на одной локации</p>
             <p class="plan__price">6 000 ₽</p>
             <ul><li>1 час съёмки</li><li>25 фото в обработке</li><li>Готово за 5 дней</li></ul>
             <a href="#" class="b b--line js-demo" data-msg="vk">Спросить про дату</a>
           </article>
-          <article class="plan plan--main up" style="--d:.08s">
+          <article class="plan plan--main up" style="--d:.08s" data-name="Стандарт">
             <span class="plan__tag">Чаще всего берут</span>
             <h3>Стандарт</h3>
             <p class="plan__for">Семья, пара или съёмка с детьми</p>
@@ -101,7 +101,7 @@
             <ul><li>2 часа, можно две локации</li><li>50 фото в обработке</li><li>Помогу с образами и местом</li><li>Готово за 7 дней</li></ul>
             <a href="#" class="b b--white js-demo" data-msg="vk">Спросить про дату</a>
           </article>
-          <article class="plan up" style="--d:.16s">
+          <article class="plan up" style="--d:.16s" data-name="Свадебный день">
             <h3>Свадебный день</h3>
             <p class="plan__for">От сборов до первого танца</p>
             <p class="plan__price">35 000 ₽</p>
@@ -203,6 +203,8 @@
     </div>
   </div>
 
+  <script>window.SHEET_URL = "prices.csv";</script>
+  <script src="../../assets/js/sheet.js" defer></script>
   <script src="script.js" defer></script>
 </body>
 </html>

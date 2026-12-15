@@ -116,9 +116,21 @@
           <p class="section__lead reveal" style="--d:.12s">Это готовые решения для разных видов бизнеса. Название и данные в примерах выдуманы — на вашем сайте будут ваши.</p>
         </div>
 
+        <div class="compare reveal" style="--d:.14s">
+          <button class="cmp is-on" type="button" data-go="start">
+            <span class="cmp__t">Старт <small>визитка</small></span>
+            <p>Человек заходит на сайт, смотрит, чем вы занимаетесь и сколько это стоит, и <b>звонит или пишет вам в ВК</b>. Заказы сайт сам не принимает. <b>Цены меняете сами в таблице.</b></p>
+            <span class="cmp__for">Подходит: автосервис, мастер, фотограф, салон</span>
+          </button>
+          <button class="cmp" type="button" data-go="max">
+            <span class="cmp__t">Максимум <small>с заказами</small></span>
+            <p>Человек <b>сам собирает заказ на сайте</b>: выбирает товары, кладёт в корзину и оформляет. Заказ приходит вам в Telegram, ВК или MAX. Можно добавить страницу оператора с чатом.</p>
+            <span class="cmp__for">Подходит: доставка, кафе, интернет-магазин</span>
+          </button>
+        </div>
+
         <div class="tabs reveal" role="tablist" style="--d:.16s">
           <button class="tab is-active" role="tab" aria-selected="true" data-tab="start">Старт</button>
-          <button class="tab" role="tab" aria-selected="false" data-tab="business">Бизнес</button>
           <button class="tab" role="tab" aria-selected="false" data-tab="max">Максимум</button>
           <span class="tabs__ink" aria-hidden="true"></span>
         </div>
@@ -157,42 +169,7 @@
             </div>
           </article>
 
-          <article class="showcase showcase--flip reveal" id="barber">
-            <div class="showcase__devices">
-              <div class="laptop" data-parallax="-0.03">
-                <div class="laptop__screen">
-                  <div class="laptop__bar"><i></i><i></i><i></i><span>stal-demo · барбершоп</span></div>
-                  <a href="demo/barber/index.html" class="laptop__view shot" aria-label="Открыть пример сайта барбершопа">
-                    <img src="assets/img/demo-barber-desktop.webp" alt="Пример сайта барбершопа на компьютере" loading="lazy">
-                  </a>
-                </div>
-                <div class="laptop__base"></div>
-              </div>
-              <div class="phone phone--small" data-parallax="0.05">
-                <div class="phone__screen shot">
-                  <img src="assets/img/demo-barber-mobile.webp" alt="Пример сайта барбершопа на телефоне" loading="lazy">
-                </div>
-              </div>
-            </div>
-            <div class="showcase__text">
-              <span class="tag">Одностраничный · заведение</span>
-              <h3>«СТАЛЬ» — страница барбершопа</h3>
-              <dl class="task">
-                <div><dt>Задача</dt><dd>Показать заведение, услуги и цены, чтобы человек сразу видел, открыто ли сейчас, и писал на запись.</dd></div>
-                <div><dt>Что сделано</dt><dd>Прайс с фото, о барбершопе, работы, часы работы и адрес. Сайт сам показывает «Открыто сейчас» или «Закрыто».</dd></div>
-              </dl>
-              <ul class="ticks">
-                <li>Всё на одной странице</li>
-                <li>Запись — в ВК, одним нажатием</li>
-              </ul>
-              <a href="demo/barber/index.html" class="btn btn--gold">Открыть пример <span aria-hidden="true">→</span></a>
-            </div>
-          </article>
-        </div>
-
-        <!-- Бизнес -->
-        <div class="tab-panel" data-panel="business" hidden>
-          <article class="showcase reveal" id="avtoservis">
+          <article class="showcase showcase--flip reveal" id="avtoservis">
             <div class="showcase__devices">
               <div class="laptop" data-parallax="-0.03">
                 <div class="laptop__screen">
@@ -214,7 +191,7 @@
               <h3>«ТОРК» — сайт автосервиса</h3>
               <dl class="task">
                 <div><dt>Задача</dt><dd>Чтобы клиент сразу видел цены на работы, доверял сервису и записывался в пару нажатий.</dd></div>
-                <div><dt>Что сделано</dt><dd>Прайс на услуги, «почему мы», этапы ремонта, галерея, отзывы, запись онлайн, кнопки «Позвонить» и «Написать».</dd></div>
+                <div><dt>Что сделано</dt><dd>Прайс на услуги, «почему мы», этапы ремонта, галерея, отзывы, форма заявки, кнопки «Позвонить» и «Написать».</dd></div>
               </dl>
               <ul class="ticks">
                 <li>Удобно на телефоне</li>
@@ -224,37 +201,6 @@
             </div>
           </article>
 
-          <article class="showcase showcase--flip reveal" id="salon">
-            <div class="showcase__devices">
-              <div class="laptop" data-parallax="-0.03">
-                <div class="laptop__screen">
-                  <div class="laptop__bar"><i></i><i></i><i></i><span>kora-demo · студия красоты</span></div>
-                  <a href="demo/salon/index.html" class="laptop__view shot" aria-label="Открыть пример сайта салона красоты">
-                    <img src="assets/img/demo-salon-desktop.webp" alt="Пример сайта салона красоты на компьютере" loading="lazy">
-                  </a>
-                </div>
-                <div class="laptop__base"></div>
-              </div>
-              <div class="phone phone--small" data-parallax="0.05">
-                <div class="phone__screen shot">
-                  <img src="assets/img/demo-salon-mobile.webp" alt="Пример сайта салона красоты на телефоне" loading="lazy">
-                </div>
-              </div>
-            </div>
-            <div class="showcase__text">
-              <span class="tag">Салон красоты · мастер</span>
-              <h3>«КОРА» — сайт студии красоты</h3>
-              <dl class="task">
-                <div><dt>Задача</dt><dd>Показать уровень мастеров и работы, снять вопросы о ценах и дать записаться без звонка.</dd></div>
-                <div><dt>Что сделано</dt><dd>Услуги и прайс, мастера, галерея работ, отзывы, онлайн-запись с выбором мастера, дня и времени.</dd></div>
-              </dl>
-              <ul class="ticks">
-                <li>Запись в пару нажатий</li>
-                <li>Заявка приходит владельцу в ВК</li>
-              </ul>
-              <a href="demo/salon/index.html" class="btn btn--gold">Открыть пример <span aria-hidden="true">→</span></a>
-            </div>
-          </article>
         </div>
 
         <!-- Максимум -->
@@ -326,6 +272,48 @@
       </div>
     </section>
 
+    <!-- ЦЕНЫ МЕНЯЕТЕ САМИ -->
+    <section class="section" id="table">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow reveal">Правки без звонков</p>
+          <h2 class="reveal" style="--d:.06s">Меняете цены сами — как в&nbsp;таблице</h2>
+          <p class="section__lead reveal" style="--d:.12s">В пакете «Старт» цены лежат в обычной таблице Google. Поменяли цифру — на сайте новая цена. Писать мне и ждать не нужно.</p>
+        </div>
+
+        <div class="tdemo reveal" style="--d:.16s">
+          <div class="tdemo__sheet" aria-label="Пример таблицы с ценами">
+            <div class="tdemo__bar"><i></i><i></i><i></i><span>Прайс · Google Таблицы</span></div>
+            <p class="tdemo__hint"><span>👆</span> Попробуйте: нажмите на цену и поменяйте её. Нажмите «да» — строка исчезнет с сайта.</p>
+            <table class="tdemo__table">
+              <thead><tr><th>Название</th><th>Цена, ₽</th><th>Показывать</th></tr></thead>
+              <tbody>
+                <tr data-i="0"><td contenteditable="true" spellcheck="false" data-f="name">Замена масла</td><td contenteditable="true" spellcheck="false" inputmode="numeric" data-f="price">800</td><td class="tdemo__tg" data-f="show" tabindex="0" role="button">да</td></tr>
+                <tr data-i="1"><td contenteditable="true" spellcheck="false" data-f="name">Замена тормозных колодок</td><td contenteditable="true" spellcheck="false" inputmode="numeric" data-f="price">1500</td><td class="tdemo__tg" data-f="show" tabindex="0" role="button">да</td></tr>
+                <tr data-i="2"><td contenteditable="true" spellcheck="false" data-f="name">Развал-схождение</td><td contenteditable="true" spellcheck="false" inputmode="numeric" data-f="price">2200</td><td class="tdemo__tg" data-f="show" tabindex="0" role="button">да</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tdemo__arrow" aria-hidden="true"><span>через 1–5 минут</span><svg viewBox="0 0 48 24" width="48" height="24"><path d="M2 12h40m-9-8 9 8-9 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="tdemo__site">
+            <div class="tdemo__bar"><i></i><i></i><i></i><span>Ваш сайт · прайс</span></div>
+            <div class="tdemo__list" id="tdemo-list" aria-live="polite">
+              <div class="trow" data-i="0"><span>Замена масла</span><i></i><b>800&nbsp;₽</b></div>
+              <div class="trow" data-i="1"><span>Замена тормозных колодок</span><i></i><b>1&nbsp;500&nbsp;₽</b></div>
+              <div class="trow" data-i="2"><span>Развал-схождение</span><i></i><b>2&nbsp;200&nbsp;₽</b></div>
+            </div>
+          </div>
+        </div>
+
+        <ol class="tsteps">
+          <li class="reveal"><span>1</span><div><h3>Присылаю ссылку</h3><p>На вашу таблицу. Она уже заполнена вашими услугами и ценами.</p></div></li>
+          <li class="reveal" style="--d:.07s"><span>2</span><div><h3>Меняете цифру</h3><p>Как в Excel: нажали, поменяли. Можно с телефона.</p></div></li>
+          <li class="reveal" style="--d:.14s"><span>3</span><div><h3>Цена на сайте</h3><p>Через 1–5 минут. Показываю на пальцах за 10 минут.</p></div></li>
+        </ol>
+        <p class="tdemo__note reveal">Новые фото, разделы и переделки по-прежнему делаю я, по вашей просьбе.</p>
+      </div>
+    </section>
+
     <!-- ЦЕНЫ -->
     <section class="section" id="prices">
       <div class="container">
@@ -338,39 +326,28 @@
         <div class="plans">
           <article class="plan card--glow reveal" style="--d:0s">
             <h3 class="plan__name">Старт</h3>
-            <p class="plan__for">Визитка или одностраничный сайт</p>
+            <p class="plan__for">Сайт-визитка: люди заходят, смотрят и звонят или пишут вам</p>
             <p class="plan__days">готово за <span data-days="start">3–5</span> дней</p>
             <ul class="ticks">
-              <li>О вас, услуги и цены</li>
-              <li>Фото, контакты, карта</li>
-              <li>Кнопки «Позвонить» и «Написать»</li>
+              <li>О вас, услуги и цены, фото, карта</li>
+              <li>Кнопки «Позвонить» и «Написать в ВК»</li>
+              <li>Цены меняете сами в таблице — за 10 минут научу</li>
+              <li>Заявка с сайта приходит вам в ВК</li>
             </ul>
             <a href="#contact" class="btn btn--ghost btn--block js-pick" data-plan="Старт">Выбрать</a>
           </article>
 
           <article class="plan plan--hot card--glow reveal" style="--d:.08s">
-            <span class="plan__badge">Популярный</span>
-            <h3 class="plan__name">Бизнес</h3>
-            <p class="plan__for">Сайт услуг: автосервис, салон, мастер</p>
-            <p class="plan__days">готово за <span data-days="business">5–7</span> дней</p>
-            <ul class="ticks">
-              <li>Всё из «Старта»</li>
-              <li>Прайс, галерея работ, отзывы</li>
-              <li>Онлайн-запись — заявка приходит в ВК</li>
-            </ul>
-            <a href="#contact" class="btn btn--gold btn--block js-pick" data-plan="Бизнес">Выбрать</a>
-          </article>
-
-          <article class="plan card--glow reveal" style="--d:.16s">
             <h3 class="plan__name">Максимум</h3>
-            <p class="plan__for">Магазин или доставка с корзиной</p>
+            <p class="plan__for">Сайт с заказами: человек сам собирает заказ в корзине</p>
             <p class="plan__days">готово за <span data-days="max">7–14</span> дней</p>
             <ul class="ticks">
-              <li>Каталог с фото и корзина</li>
-              <li>Заказ приходит вам в ВК</li>
-              <li>Сами меняете каталог и цены</li>
+              <li>Каталог с фото, категории, корзина</li>
+              <li>Заказ приходит вам в Telegram, ВК или MAX</li>
+              <li>Сами меняете каталог и цены в админке</li>
+              <li>По желанию: страница оператора с чатом</li>
             </ul>
-            <a href="#contact" class="btn btn--ghost btn--block js-pick" data-plan="Максимум">Выбрать</a>
+            <a href="#contact" class="btn btn--gold btn--block js-pick" data-plan="Максимум">Выбрать</a>
           </article>
         </div>
 
@@ -378,6 +355,7 @@
           <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5M12 8h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
           Хостинг и домен оплачиваются отдельно и напрямую. Оформляются на вас — сайт полностью ваш.
         </p>
+        <p class="plans__quiz reveal"><a href="#quiz">Не знаете, что выбрать? Пройдите короткую викторину →</a></p>
       </div>
     </section>
 
@@ -461,7 +439,11 @@
           <details class="reveal"><summary>Что входит в работу?</summary><div class="faq__a"><p>Дизайн, тексты, подключение домена, два круга правок и <span data-c="fixDays">30</span> дней исправлений после запуска. Условия и стоимость обсудим лично — я называю их до начала работы.</p></div></details>
           <details class="reveal"><summary>Что платить потом?</summary><div class="faq__a"><p>Только хостинг и домен — платите напрямую хостингу, без наценки и абонплаты мне.</p></div></details>
           <details class="reveal"><summary>На кого будет оформлен сайт?</summary><div class="faq__a"><p>На вас: домен, хостинг и все доступы. Если захотите уйти к другому разработчику — сайт останется вашим.</p></div></details>
-          <details class="reveal"><summary>Кто будет менять цены и фото?</summary><div class="faq__a"><p>В пакете «Максимум» — вы сами, через простое управление. В остальных пакетах — я по вашей просьбе.</p></div></details>
+          <details class="reveal"><summary>Кто будет менять цены и фото?</summary><div class="faq__a"><p>В «Старте» цены и описания вы меняете сами в обычной таблице — покажу за 10 минут. Новые фото и разделы делаю я по вашей просьбе. В «Максимуме» каталог и цены вы меняете сами через простое управление.</p></div></details>
+          <details class="reveal"><summary>В чём разница между «Старт» и «Максимум»?</summary><div class="faq__a"><p>«Старт» — сайт-визитка: человек смотрит, что вы делаете и сколько это стоит, и пишет или звонит вам. «Максимум» — сайт с заказами: человек сам собирает заказ в корзине, и вы получаете его готовым. Ещё в «Максимуме» вы сами меняете товары и цены через админку.</p></div></details>
+          <details class="reveal"><summary>Куда приходят заказы в «Максимуме»?</summary><div class="faq__a"><p>В Telegram, ВКонтакте или MAX — как вам удобнее, подключаю я. Можно добавить отдельную страницу оператора: там все заказы с адресом, временем и комментариями и чат поддержки с покупателями.</p></div></details>
+          <details class="reveal"><summary>А промокоды, скидки, СМС?</summary><div class="faq__a"><p>Это дополнительные функции. Обсудим под вашу задачу: что нужно, сколько займёт и сколько будет стоить. Платные сервисы вроде СМС оплачиваются напрямую сервису, я заранее скажу примерные расходы.</p></div></details>
+          <details class="reveal"><summary>Почему у разных сайтов разная стоимость?</summary><div class="faq__a"><p>От задачи: сколько товаров и разделов, нужны ли заказы, админка, страница оператора и допы. Поэтому точную цену называю после короткого разговора, а не «с потолка».</p></div></details>
           <details class="reveal"><summary>Чем вы отличаетесь от студии?</summary><div class="faq__a"><p>Вы работаете напрямую со мной: нет менеджеров, офиса и лишних согласований. Сайты простые и понятные — без того, что вам не нужно.</p></div></details>
           <details class="reveal"><summary>Что нужно от меня?</summary><div class="faq__a"><p>Название, услуги и цены, фото, адрес и контакты. Если чего-то нет — подскажу, как быстро собрать.</p></div></details>
           <details class="reveal"><summary>А если не понравится?</summary><div class="faq__a"><p>Вы видите готовый сайт до окончательной оплаты, и у вас есть два круга правок. Оплата: <span data-c="payment">50% перед стартом, 50% после запуска</span>.</p></div></details>
@@ -471,6 +453,20 @@
     </section>
 
     <!-- СВЯЗЬ -->
+    <!-- ВИКТОРИНА -->
+    <section class="section" id="quiz">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow reveal">Подберём сайт</p>
+          <h2 class="reveal" style="--d:.06s">Ответьте на несколько вопросов — и я пойму, что вам нужно</h2>
+          <p class="section__lead reveal" style="--d:.12s">Займёт пару минут. В конце ответы соберутся в одно сообщение, останется отправить его мне в ВК. Где непонятно — нажмите «Что это?».</p>
+        </div>
+        <div class="quiz reveal" id="quiz-box" style="--d:.16s">
+          <p class="quiz__nojs">Включите JavaScript, чтобы пройти викторину, или просто напишите мне в ВК, что вам нужно.</p>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="contact">
       <div class="container">
         <div class="cta reveal">
@@ -480,7 +476,7 @@
             <p>Скопируйте готовое сообщение, вставьте в ВК и допишите пару слов о себе.</p>
 
             <div class="template">
-              <p class="template__text" id="tpl">Здравствуйте! Хочу сайт для <span class="template__gap">своего бизнеса</span>, пакет <span class="template__gap" id="tpl-plan">«Бизнес»</span>.</p>
+              <p class="template__text" id="tpl">Здравствуйте! Хочу сайт для <span class="template__gap">своего бизнеса</span>, пакет <span class="template__gap" id="tpl-plan">«Старт»</span>.</p>
               <button class="btn btn--sm btn--ghost js-copy" type="button">Скопировать</button>
             </div>
 
@@ -527,5 +523,6 @@
 
   <script src="content.js"></script>
   <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/quiz.js" defer></script>
 </body>
 </html>

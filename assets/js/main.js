@@ -193,6 +193,33 @@
   openFromHash();
   window.addEventListener("hashchange", openFromHash);
 
+  // Карточки «Старт / Максимум» над вкладками: клик переключает вкладку, активная подсвечивается
+  var cmps = $$(".cmp[data-go]");
+  cmps.forEach(function (c) { c.addEventListener("click", function () { var t = $('.tab[data-tab="' + c.getAttribute("data-go") + '"]'); if (t) t.click(); }); });
+  tabs.forEach(function (t) { t.addEventListener("click", function () { cmps.forEach(function (c) { c.classList.toggle("is-on", c.getAttribute("data-go") === t.getAttribute("data-tab")); }); }); });
+
+  /* ---------- Живая таблица: меняешь цену — меняется «сайт» ---------- */
+  (function () {
+    var rows = $$(".tdemo__table tbody tr"), list = $("#tdemo-list");
+    if (!rows.length || !list) return;
+    function fmt(v) { v = (v || "").replace(/\D/g, ""); return v ? v.replace(/\B(?=(\d{3})+(?!\d))/g, "\u00A0") + "\u00A0₽" : "—"; }
+    function sync(tr, flash) {
+      var i = tr.getAttribute("data-i"), row = $('.trow[data-i="' + i + '"]', list);
+      var name = $('[data-f="name"]', tr).textContent.trim(), price = $('[data-f="price"]', tr).textContent, show = $('[data-f="show"]', tr).textContent.trim().toLowerCase() !== "нет";
+      $("span", row).textContent = name || "…"; $("b", row).textContent = fmt(price); row.hidden = !show;
+      if (flash && !reduce) { row.classList.remove("is-flash"); void row.offsetWidth; row.classList.add("is-flash"); }
+    }
+    rows.forEach(function (tr) {
+      tr.addEventListener("input", function () { sync(tr, true); });
+      var tg = $('[data-f="show"]', tr);
+      function toggle() { tg.textContent = tg.textContent.trim().toLowerCase() === "нет" ? "да" : "нет"; tg.classList.toggle("is-off", tg.textContent === "нет"); sync(tr, true); }
+      tg.addEventListener("click", toggle);
+      tg.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); } });
+    });
+    // Enter в ячейке не делает перенос строки
+    $(".tdemo__table").addEventListener("keydown", function (e) { if (e.key === "Enter" && e.target.isContentEditable) { e.preventDefault(); e.target.blur(); } });
+  })();
+
   /* ---------- Вопросы: плавное открытие ---------- */
   $$(".faq details").forEach(function (d) {
     var sum = $("summary", d), body = $(".faq__a", d);
